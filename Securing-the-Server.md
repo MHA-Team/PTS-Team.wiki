@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -20,13 +20,13 @@
 ## Page Table of Contents
 
 In this section, we will discuss the following steps:
-* [Root Password](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#root-password)
-* [SUDO user account](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#sudo-user-account)
-* [PlexGuide Install](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#plexguide-install)
-* [Fail2Ban](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#fail2ban)
-* [UFW](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#ufw)
-* [SSH Root Access](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#ssh-root-access)
-* [SSH Key Method - Not done yet!](https://github.com/PTS-Team/PTS-Team/wiki/Securing-the-Server#ssh-key-method)
+* [Root Password](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#root-password)
+* [SUDO user account](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#sudo-user-account)
+* [PlexGuide Install](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#plexguide-install)
+* [Fail2Ban](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#fail2ban)
+* [UFW](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#ufw)
+* [SSH Root Access](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#ssh-root-access)
+* [SSH Key Method - Not done yet!](https://github.com/MHA-Team/PTS-Team/wiki/Securing-the-Server#ssh-key-method)
 
 ## Root Password
 

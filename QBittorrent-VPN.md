@@ -5,7 +5,7 @@
 ----
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-qbit.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-qbit.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -20,7 +20,7 @@ _**Table of Contents**_
 # 1. Intro
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-qbit.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-qbit.png" width="150"/>
 </p>
 
 qBittorrent is a bittorrent client programmed in C++ / Qt that uses libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other bittorrent clients out there. qBittorrent is fast, stable and provides unicode support as well as many features. This Docker image is using the headless configuration with the web frontend enabled, as well as OpenVPN to ensure a secure and private connection to the Internet, including use of iptables to prevent IP leakage when the tunnel is down. Privoxy is also included to allow unfiltered access to index sites, to use Privoxy please point your application at `qbittorrent:8118`. (credit: [binhex](https://github.com/binhex/arch-qbittorrentvpn))
@@ -40,11 +40,11 @@ See [section 4](#4-configuration) for more advanced configurations including how
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | qbittorrent:8098 | Only for [[Internal App-to-App Communication]] 
+traefik** | qbittorrent:8098 | Only for [[Internal App-to-App Communication]]
 https | qbittorrent.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8098 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8098 | Ideal Only for Local Servers
-privoxy† | qbittorrent:8118 | Only for [[Internal App-to-App Communication]] 
+privoxy† | qbittorrent:8118 | Only for [[Internal App-to-App Communication]]
 
 ** Ideal for Apps to communicate between with one another. [[Click Here|Internal App-to-App Communication]] for more info!
 
@@ -102,9 +102,9 @@ The contents should be similar to the following example:
 ## Environmental Variables
 Variable | Value | Notes
 ---|---|---
-PUID | 1000 | 
-PTSID | 1000 | 
-UMASK | 000 | 
+PUID | 1000 |
+PTSID | 1000 |
+UMASK | 000 |
 VPN_ENABLED | no | yes/no
 VPN_USER | username | VPN username
 VPN_PASS | password | VPN password
@@ -112,7 +112,7 @@ VPN_PROV | custom | custom, pia or airvpn
 VPN_OPTIONS |  | Additional OpenVPN configuration
 STRICT_PORT_FORWARD | no | yes/no
 ENABLE_PRIVOXY | no | yes/no
-LAN_NETWORK | 172.18.0.0/16 | 
+LAN_NETWORK | 172.18.0.0/16 |
 NAME_SERVERS | 1.1.1.1,84.200.69.80,37.235.1.174,185.121.177.177 | Cloudflare, DNS.Watch, OpenDNS, OpenNIC
 DEBUG | false | true/false
 WEBUI_PORT | 8098 | Must match Internal port
@@ -128,6 +128,3 @@ Temporary Download Folder | /mnt/incomplete/qbittorrent
 Completed Download Folder | /mnt/downloads/qbittorrent
 Saved Torrents Folder | /mnt/torrent
 Torrent Watch Folder | /mnt/torrent/watch
-
-
-

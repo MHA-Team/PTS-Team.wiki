@@ -1,6 +1,6 @@
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-netdata.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-netdata.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,7 +16,7 @@ _**Table of Contents**_
 Netdata is an extremely useful program in that it will provide the server owner an immense amount of information. Depending on amount of resources the server owner has, Netdata will assist by providing information on where the server container certain choke points. Most of the choke point can easily be identified by hard-drive usage, bandwidth limitations, ram utilization, and much more!
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-netdata.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-netdata.png" width="150"/>
 </p>
 
 # 2. YouTube
@@ -29,7 +29,7 @@ Netdata is an extremely useful program in that it will provide the server owner 
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | netdata:19999 | Only for [[Internal App-to-App Communication]] 
+traefik** | netdata:19999 | Only for [[Internal App-to-App Communication]]
 https | netdata.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:19999 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:19999 | Ideal Only for Local Servers
@@ -38,5 +38,4 @@ http | ipv4:19999 | Ideal Only for Local Servers
 
 # 4. Summary
 
-Netdata is a great asset to utilize. Be aware that Netdata has 0 built-in protections. Utilizing Netdata on a local network is fine, but if running Netdata on a remote server; the server owner needs to deploy [[PTS Shield]] to protect the program. 
-
+Netdata is a great asset to utilize. Be aware that Netdata has 0 built-in protections. Utilizing Netdata on a local network is fine, but if running Netdata on a remote server; the server owner needs to deploy [[PTS Shield]] to protect the program.

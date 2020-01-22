@@ -14,7 +14,7 @@ _**​Special Note: Check with your server provider if they throttle speeds (so 
 ## **DelugeVPN**
 
 To access **Deluge** either use http://delugevpn.(domain.com) or use port **_8112_** with (your-ip):8112 if accessing locally or SSH tunnelling.
-* Please visit our [wiki](https://github.com/PTS-Team/PTS-Team/wiki/Traefik) page for more info on how to setup your subdomain
+* Please visit our [wiki](https://github.com/MHA-Team/PTS-Team/wiki/Traefik) page for more info on how to setup your subdomain
 
 The default password is _**deluge**_
 * We recommend changing it asap!
@@ -61,7 +61,7 @@ I prefer the look of the **Flood** interface, but you have more control with the
 
 * To access **ruTorrent** gui either use https://rutorrent.(domain.com) or port **_9080_** with (your-ip):9080 if accessing locally or SSH tunnelling.
 * To access **Flood** gui either use https://flood.(domain.com) or port **_3000_** with (your-ip):3000 if accessing locally or SSH tunnelling.
-* Please visit our [wiki](https://github.com/PTS-Team/PTS-Team/wiki/Traefik) page for more info on how to setup your subdomain
+* Please visit our [wiki](https://github.com/MHA-Team/PTS-Team/wiki/Traefik) page for more info on how to setup your subdomain
 * The default username for **ruTorrent** interface is _**admin**_ and the password is _**rutorrent**_ , follow the following instructions for the **Flood** interface:-
 
 When first using the _**Flood**_ interface of **rTorrentVPN** you will be greeted with a login page

@@ -1,6 +1,6 @@
 
 ### Useful Starter Links
-1. [Introduction](https://github.com/PTS-Team/PTS-Team/wiki)
+1. [Introduction](https://github.com/MHA-Team/PTS-Team/wiki)
 1. [G-Suite Signup](https://goo.gl/7NR3Da)
 1. [[Recommended NewsHosts]]
 1. [[Change Log]]
@@ -19,12 +19,12 @@
 <details open><summary><strong>PTS-Team</strong></summary>
 
 1. [[SSH Server Access]]
-1. [Install PTS](https://github.com/PTS-Team/PTS-Team/wiki)
+1. [Install PTS](https://github.com/MHA-Team/PTS-Team/wiki)
 1. [[WatchTower]]
-1. [[Remote Path Mappings]] 
+1. [[Remote Path Mappings]]
 
 </details>
-<br /> 
+<br />
 
 <details open><summary><strong>Data Transport</strong></summary>
 
@@ -32,7 +32,7 @@
     1. [[Google OAuth Keys|Google OAuth Keys]]
     1. [[PTS Move|PTS Move]]
     1. [[PTS Blitz|PTS Blitz]]
-    1. [[2nd HD Option|Using 2nd Harddrive]] 
+    1. [[2nd HD Option|Using 2nd Harddrive]]
 
 </details>
 
@@ -55,14 +55,14 @@
 1. [[Accessing PTS Apps|Accessing PTS Apps]]
 1. [[App Port Scheme|PTS App Ports]]
 
-### Tools & Services 
-- [[PTS Vault - Data Storage]]	
-  -  [[PTS Cron | PTS Cron]]	
-- [[PTSPatrol|PTSPatrol]]	
+### Tools & Services
+- [[PTS Vault - Data Storage]]
+  -  [[PTS Cron | PTS Cron]]
+- [[PTSPatrol|PTSPatrol]]
 - [[Plex AutoScan in Docker Container]]
 - [[Plex_Dupefiner|Plex_Dupe]]
-- [[Traktarr|Traktarr]]		
-- [[System & Network Auditor|Tools: System & Network Auditor]]	
+- [[Traktarr|Traktarr]]
+- [[System & Network Auditor|Tools: System & Network Auditor]]
 - [[PreInstaller & UnInstaller|PreInstaller & UnInstaller]]
 
 <details open><summary><strong>Core Apps [Expand]</strong></summary>
@@ -100,7 +100,7 @@
 1. [[Bitwarden]]
 1. [[BookSonic]]
 1. [[cAdvisor]]
-1. [[Cloud Commander]]	
+1. [[Cloud Commander]]
 1. [[DDClient]]
 1. [[Deezloaderremix]]
 1. [[Deluge]]
@@ -158,11 +158,11 @@
 1. [[ZeroTier]]
 
 </details>
-	
+
 ### Misc Info & Articles
 
 1. [[Change Server Time]]
-1. [[Fail2Ban]]	
+1. [[Fail2Ban]]
 1. [[Custom Containers|Custom Containers]]
 1. [[Deploying Varken, Influx, Telegraf, Grafana]]
 

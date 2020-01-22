@@ -1,23 +1,23 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
-  <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/> 
-  <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/> 
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/> 
-  <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/> 
-  <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
+  <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
+  <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
 
 ----
 
 # Table of Contents: Organizr
 
-* [About Organizr](https://github.com/PTS-Team/PTS-Team/wiki/Organizr#about-organizr)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/Organizr#installing-organizr-via-PTS)
-* [Configure Organizr](https://github.com/PTS-Team/PTS-Team/wiki/Organizr#configure-organizr)
-* [Accessing Organizr](https://github.com/PTS-Team/PTS-Team/wiki/Organizr#accessing-organizr-via-plexguide)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Organizr#PTS-forum-support-organizr)
+* [About Organizr](https://github.com/MHA-Team/PTS-Team/wiki/Organizr#about-organizr)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/Organizr#installing-organizr-via-PTS)
+* [Configure Organizr](https://github.com/MHA-Team/PTS-Team/wiki/Organizr#configure-organizr)
+* [Accessing Organizr](https://github.com/MHA-Team/PTS-Team/wiki/Organizr#accessing-organizr-via-plexguide)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Organizr#PTS-forum-support-organizr)
 
 ## About Organizr
 
@@ -27,7 +27,7 @@ Organizr is a webpage that build out all of your services into a single location
 * Author: https://github.com/causefx
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Accessing Organizr via PlexGuide
@@ -39,7 +39,7 @@ Once deployed via Docker, you can access Organizr through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing Organizr via PTS
@@ -61,7 +61,7 @@ Visit Organizr via the following address provided to you!
 ----
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure Organizr
@@ -105,7 +105,7 @@ From here, you create various tabs in order to configure your full frontal layou
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Organizr#table-of-contents-organizr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 [![N|Demo](https://pgblitz.com/media/PTSdemo-png.16/full)](https://PTS)

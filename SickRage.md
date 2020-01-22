@@ -1,6 +1,6 @@
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sickrage.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sickrage.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -16,11 +16,9 @@ SickRage has been known to have a long divisive history between within itself be
 [CLICK HERE](https://PTS/news/wiki/sickrage/)
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-sickrage.png" width="200"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-sickrage.png" width="200"/>
 </p>
 
 # 2. Summary
 
 NONE SO FAR
-
-

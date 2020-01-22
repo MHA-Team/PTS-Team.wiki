@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-headphones.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-headphones.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -17,7 +17,7 @@ WIKI UNDER CONSTRUCTION - PLEASE CLICK THE LINK BELOW FOR THE OLDER WIKI
 [CLICK HERE](https://PTS/news/wiki/headphones/)
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-headphones.png" width="250"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-headphones.png" width="250"/>
 </p>
 
 Installing Headphones through PlexGuide
@@ -46,5 +46,3 @@ Check "Keep Files for Seeding"
 # 2. Summary
 
 NONE SO FAR
-
-

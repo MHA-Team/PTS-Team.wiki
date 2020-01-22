@@ -25,7 +25,7 @@ _**Table of Contents**_
 PTS move was established as the transport system that was originally built for PlexGuide. PTS Move provides you the ability to transfer your files in the most simplistic manner. PTS Move no longer requires you to edit your rclone config for its setup. For the encrypted edition, the user no longer has to configure gcrypt. All of this is automated through [[PTS Clone]].
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSmove-general.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSmove-general.png" width="600"/>
 </p>
 
 # 2. PTS Move Advantages - Disadvantages
@@ -49,7 +49,7 @@ Disadvantages of PTS Move over [[PTS Blitz]]:
 
 ## ii. Information
 
-The setup for this process is easy.  
+The setup for this process is easy.
 
 * Have the [[Google OAuth Keys]] generated and saved!
 * Select PTS Move Unencrypted
@@ -71,12 +71,12 @@ The setup for this process is easy.
 
 ## ii. Information
 
-The setup for this process is easy.  
+The setup for this process is easy.
 
 * Have the [[Google OAuth Keys]] generated and saved!
 * Select PTS Move Encrypted
 * Goto PTS Clone - OAuth & Mounts
-* Set the Client ID 
+* Set the Client ID
 * Set the Secret ID
 * Set a Primary Password & SALT Password
 * Select GDrive under the rclone configuration and validate the link
@@ -96,15 +96,11 @@ it reads the download mappings and instead of looking for `/mnt/downloads/_downl
 --
 Arr has to organize the files, To hardlink inside mergerfs, it requires everything being inside the merger (aka /mnt/unionfs) for rapid importing to work. The downloader mappers tell arr to look in /mnt/unionfs/nzbget so then it does a mv. But underlying, mergerfs will do a rename in the real location, which is /mnt/downloads. There isn't a way to force that rename operation to occur in /mnt/move instead or we would just do that, this is a behavior we cannot change.
 
-Files that exist in `/mnt/downloads/_category_` will be moved for uploading. 
+Files that exist in `/mnt/downloads/_category_` will be moved for uploading.
 
 Move runs in a batch, it grabs everything ready at that time and uploads it. It **will not** move other files in the background while actively uploading!
 
 Arr however will continue to import and organize the next set of files. So typically files sit in `/mnt/downloads/_category_` for 0-45m (depending on active upload).
 
 During this entire process, once arr does the import, the file stays at `/mnt/unionfs/_category_/[...]`
-this is so plex can scan it and have it available without first waiting for it to be uploaded. 
-
-
-
-
+this is so plex can scan it and have it available without first waiting for it to be uploaded.

@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/d2bQayq.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/d2bQayq.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -20,7 +20,7 @@ MariaDB is designed as a drop-in replacement of MySQL® with more features, new 
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | mariadb:6603 | Only for [[Internal App-to-App Communication]] 
+traefik** | mariadb:6603 | Only for [[Internal App-to-App Communication]]
 https† | mariadb.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:6603 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:6603 | Ideal Only for Local Servers
@@ -56,5 +56,3 @@ For example:
 # 4. Summary
 
 The MariaDB container is solely a database on its own but can be used by other containers or applications which require a MySQL/MariaDB instance.
-
-

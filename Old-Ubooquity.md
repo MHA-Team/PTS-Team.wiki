@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -13,18 +13,18 @@
 
 # Table of Contents: Ubooquity
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#official-logo)
-* [About Ubooquity](https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#about-ubooquity)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#installing-ubooquity-via-PTS)
-* [Configure Ubooquity](https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#configure-ubooquity)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#PTS-forum-support-ubooquity)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#official-logo)
+* [About Ubooquity](https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#about-ubooquity)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#installing-ubooquity-via-PTS)
+* [Configure Ubooquity](https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#configure-ubooquity)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#PTS-forum-support-ubooquity)
 
 ## Official Logo
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/logo-jpeg.135/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About Ubooquity
@@ -38,7 +38,7 @@ Metadata from library management software Calibre and ComicRack are also support
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180506_291-png.136/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -52,7 +52,7 @@ Once deployed via Docker, you can access Ubooquity through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing Ubooquity via PTS
@@ -72,7 +72,7 @@ Visit HUbooquity via the following address provided to you!
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180506_293-png.138/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -82,7 +82,7 @@ Visit HUbooquity via the following address provided to you!
 FILL ME IN
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -92,7 +92,7 @@ FILL ME IN
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Ubooquity#table-of-contents-ubooquity" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

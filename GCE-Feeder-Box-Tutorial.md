@@ -8,9 +8,9 @@
 * CleanUp Author : Admin9705 - Yes, I was blue in the face scripting more and cleaning :D
 * Original Poster: xxx
 * Community      : Thank you for BETA Testing & Schooling Us to get this right for everyone!
- 
+
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -20,7 +20,7 @@
 Basically fill out here what it is
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -80,7 +80,7 @@ When you are finished with your establishing your Compute Engine, visit the fron
 <p align="left"><kbd><img src="https://pgblitz.com/media/screenshot_3-png.147/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -100,7 +100,7 @@ If you get this error below afterwards, it means there is a 99.9 percent chance 
 <p align="right"><kbd><img src="https://pgblitz.com/media/snip20180512_413-png.171/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -119,7 +119,7 @@ From there, you will click a top to ```reserve a static ip address```.
 
 <p align="left"><kbd><img src="https://pgblitz.com/media/snip20180512_410-png.168/full"></kbd></p>
 
-Next, you will click firewall rules and add a new one.  
+Next, you will click firewall rules and add a new one.
 
 <p align="left"><kbd><img src="https://pgblitz.com/media/snip20180512_411-png.169/full"></kbd></p>
 
@@ -132,7 +132,7 @@ If you are having problems, just select the all option; but just keep in mind th
 Now test by going to your programs.  IPv4:9000 should work by default due to it being Portainer.  If you just applied the rules, wait up-to 1 minute for the modified Google Firewall rules to kick in.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -206,7 +206,7 @@ Verify that there are teamdrive directories you made eariler in `/mnt/rcache`
 Verify unionfs is mounted with `systemctl status unionfsc`. If it isn't, check the error message and restart it with `systemctl restart unionfsc`.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -215,7 +215,7 @@ Verify unionfs is mounted with `systemctl status unionfsc`. If it isn't, check t
 
 Before you start this process, ensure that you utilize CloudCMD.  By default, this program will deploy and will be installed for you! CloudCMD allows you to upload your files to your server just by dragging and dropping your files! Visit http://your-ipv4:7999.  The default username and password is ```plex``` | ```guide```
 
-NOTE: You can change the username and password if you wish once your inside the program. For more information, visit the [[CloudCMD Wiki Page]](https://github.com/PTS-Team/PTS-Team/wiki/CloudCMD)
+NOTE: You can change the username and password if you wish once your inside the program. For more information, visit the [[CloudCMD Wiki Page]](https://github.com/MHA-Team/PTS-Team/wiki/CloudCMD)
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180512_438-png.175/full"></kbd></p>
 
@@ -229,12 +229,12 @@ Load up http://yourip:8000 and you will see where you will upload your json file
 
 ### Create JSON Files & Upload using CLOUDCMD
 
-Visit: https://github.com/PTS-Team/PTS-Team/wiki/ST2-JSON-Files-&-CloudCMD-Upload
+Visit: https://github.com/MHA-Team/PTS-Team/wiki/ST2-JSON-Files-&-CloudCMD-Upload
 
 Follow the instructions properly!
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -244,7 +244,7 @@ Follow the instructions properly!
 If you followed everything.... (fill later)
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -257,7 +257,7 @@ Troubleshooting:
 3. Make sure the line `user_allow_other` is uncommented in `/etc/fuse.conf`
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ---
@@ -267,7 +267,7 @@ Troubleshooting:
 https://pgblitz.com/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/GCE-Feeder-Box-Tutorial#table-of-contents-gcefb" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

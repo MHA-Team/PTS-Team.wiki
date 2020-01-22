@@ -1,3 +1,1 @@
-Wiki - [Wiki](https://github.com/PTS-Team/PTS-Team/wiki)
-
-
+Wiki - [Wiki](https://github.com/MHA-Team/PTS-Team/wiki)

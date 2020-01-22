@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-organizr.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-organizr.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -19,7 +19,7 @@ Hydra2 is a meta-search service for NZB indexers, the "spiritual successor" to N
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | nzbhydra2:5076 | Only for [[Internal App-to-App Communication]] 
+traefik** | nzbhydra2:5076 | Only for [[Internal App-to-App Communication]]
 https | nzbhydra2.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:5076 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:5076 | Ideal Only for Local Servers
@@ -41,4 +41,3 @@ plex:32400
 
 for the tab url, use your web domain url (FQDN)
 https://appname.domain.com
-

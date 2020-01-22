@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -14,7 +14,7 @@ NOTES UNTIL FINISHED
 
 PTSCache basically deploys two rclone caches, one is your personal gsuite with the other being your teamdrive.
 
-Basically, we no longer need PLEXDRIVE while having the ability to read both drives through a combonation unionfs.  Your downloaded file will not upload via the traditional rclone route, by either through the traditional move service or SuperTransfer2.  
+Basically, we no longer need PLEXDRIVE while having the ability to read both drives through a combonation unionfs.  Your downloaded file will not upload via the traditional rclone route, by either through the traditional move service or SuperTransfer2.
 
 PTSScan is being intergrated to ensure that your files show up right away (Bryde has been a great help).  We added a scan delay due to shows taking a few minutes to show up.  Since files hit /mnt/move, it shouldn't take long due to the fact the file local and is almost ready for scanning.  Please be patient with this writeup until more automated.
 

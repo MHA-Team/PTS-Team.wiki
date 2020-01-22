@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://github.com/Flexget/webui/blob/develop/src/images/header.png?raw=true" width="400"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://github.com/Flexget/webui/blob/develop/src/images/header.png?raw=true" width="400"/>
 </p>
 
 _**Table of Contents**_
@@ -20,7 +20,7 @@ FlexGet is a multipurpose automation tool for content like torrents, nzbs, podca
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | flexget:5050 | Only for [[Internal App-to-App Communication]] 
+traefik** | flexget:5050 | Only for [[Internal App-to-App Communication]]
 https | flexget.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:6060 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:6060 | Ideal Only for Local Servers
@@ -64,7 +64,3 @@ FlexGet is also able to connect with deluge using deluge-common, which can be in
 Please note: This Docker image does NOT run Deluge. Consider running a Deluge Docker image alongside this one.
 
 For deluge to work you need to set `TORRENT_PLUGIN` environment variable to "deluge".
-
-
-
-

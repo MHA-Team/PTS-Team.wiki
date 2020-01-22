@@ -16,7 +16,7 @@ You need to specify your provider and credentials with environment variables, as
 It also bundles an installation of Tinyproxy to also be able to proxy web traffic over your VPN, as well as scripts for opening a port for Transmission if you are using PIA or Perfect Privacy providers.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://raw.githubusercontent.com/transmission/transmission/master/web/images/webclip-icon.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://raw.githubusercontent.com/transmission/transmission/master/web/images/webclip-icon.png" width="150"/>
 </p>
 
 # 2. Access Information
@@ -27,7 +27,7 @@ This container has 2 access points: the Transmission Web UI and the Web Proxy (t
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | transmission:9091 | Only for [[Internal App-to-App Communication]] 
+traefik** | transmission:9091 | Only for [[Internal App-to-App Communication]]
 https | transmission.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:9091| Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:9091| Ideal Only for Local Servers
@@ -36,7 +36,7 @@ http | ipv4:9091| Ideal Only for Local Servers
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | transmission:8888| Only for [[Internal App-to-App Communication]] 
+traefik** | transmission:8888| Only for [[Internal App-to-App Communication]]
 https | N/A | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8888 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8888| Ideal Only for Local Servers
@@ -94,7 +94,7 @@ For configuration examples, see the [plug-in page](https://github.com/nning/tran
 
 Other customizations to the container include:
 * IP Blocklist by [John Tyree](https://gist.github.com/johntyree/3331662) (blocks the "bad guys")
-* "Transmission Web Control" Web UI by [ronggang](https://github.com/ronggang/transmission-web-control) 
+* "Transmission Web Control" Web UI by [ronggang](https://github.com/ronggang/transmission-web-control)
 **Can be changed to combustion or utekka in environment variables**
 * Creates a TUN device if not available on the host (controlled by `CREATE_TUN_DEVICE=true`)
 * Torrent watch folder set to `opt/appdata/transmission/watch` (Disabled by Default - Enabled in settings or `TRANSMISSION_WATCH_DIR_ENABLED=false`)
@@ -106,5 +106,3 @@ For more information, including additional configuration options, see the offica
 * [Transmission](https://github.com/transmission/transmission)
 * [docker-transmission-openvpn](https://github.com/haugene/docker-transmission-openvpn) ([Docker Hub](https://hub.docker.com/r/haugene/transmission-openvpn))
 * [transmission-rss](https://github.com/nning/transmission-rss)
-
-

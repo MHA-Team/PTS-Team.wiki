@@ -1,12 +1,12 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
-  <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/> 
-  <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/> 
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/> 
-  <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/> 
-  <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
+  <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
+  <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
 
 ----
@@ -17,24 +17,24 @@
 
 # Table of Contents: PlexGuide Intro & Quick FAQ
 
-* [About PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#about-plexguide)
-* [Introduction Video](https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#introduction-video)
-* [Quick FAQ 101](https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#quick-faq-101)
+* [About PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#about-plexguide)
+* [Introduction Video](https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#introduction-video)
+* [Quick FAQ 101](https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#quick-faq-101)
 
 ### About PLEXGuide
 
 PlexGuide is an all-in-one media solution that deploys a Media Server through the use of your Local HD or Google Drive; serving as an unlimited back-end storage. PlexGuide utilizes Ansible and Docker to streamline your Media Server, while deploying multiple tools for your Server Operations.
 
 * Main Website: https://PTS
-* Project GITHUB: https://github.com/PTS-Team/PTS-Team
+* Project GITHUB: https://github.com/MHA-Team/PTS-Team
 * Project Manager: [Admin9705](https://github.com/Admin9705)
-* Team Authors: https://github.com/PTS-Team/PTS-Team/graphs/contributors
+* Team Authors: https://github.com/MHA-Team/PTS-Team/graphs/contributors
 
 <p align="center"><b>Manage PlexGuide - AnyTime, Anywhere!</b></p>
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180424_194-png.75/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#table-of-contents-plexguide-intro--quick-faq-101" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#table-of-contents-plexguide-intro--quick-faq-101" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ### Introduction Video
@@ -48,7 +48,7 @@ PlexGuide is an all-in-one media solution that deploys a Media Server through th
 ----
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#table-of-contents-plexguide-intro--quick-faq-101" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#table-of-contents-plexguide-intro--quick-faq-101" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ### Quick FAQ 101
@@ -125,7 +125,7 @@ PlexGuide is an all-in-one media solution that deploys a Media Server through th
 **A:** We need coders, designers, webmasters... whatever skill you have and you think it can help; please @Admin9705 or @Deiteq or @designgears. This project is based on having fun (with headaches) and making other's lives better through ease of a media server deployment.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#table-of-contents-plexguide-intro--quick-faq-101" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/> 
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101#table-of-contents-plexguide-intro--quick-faq-101" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

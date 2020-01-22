@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sab.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sab.png" width="500"/>
 </p>
 
 Quick Reference - [http://sabnzbd.PTS](http://sabnzbd.PTS)
@@ -19,14 +19,14 @@ _**Table of Contents**_
 A newsgroup / torrent managing program that downloads NZBGET files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. SABNZBD is known for it's user interface, but PlexGuide recommends to [[NZBGET]]. Either way, the choice is yours!
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sabnzbd-banner.png" width="400"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sabnzbd-banner.png" width="400"/>
 </p>
 
 # 2. Access Information
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | sabnzbd:8080 | Only for [[Internal App-to-App Communication]] 
+traefik** | sabnzbd:8080 | Only for [[Internal App-to-App Communication]]
 https | sabnzbd.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8080 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8080 | Ideal Only for Local Servers
@@ -70,11 +70,9 @@ Path | Info
 --- | ---
 Temporary Download Folder | /mnt/incomplete/nzb
 Completed Download Folder | /mnt/downloads/nzb
-Watched Folder | /mnt/nzb/watch 
-Scripts Folder | /scripts 
+Watched Folder | /mnt/nzb/watch
+Scripts Folder | /scripts
 
 # 6. Summary
 
 That's it; PlexGuide takes care of the rest for you! View the video attached above for more detailed information!
-
-

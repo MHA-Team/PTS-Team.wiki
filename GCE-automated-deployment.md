@@ -7,14 +7,14 @@ _**Table of Contents**_
 1. [Configuring a GCE instance](#4-Configuring-a-GCE-instance)
 
 ----
-Note: Please read the [GCE Introduction](https://github.com/PTS-Team/PTS-Team/wiki/Google-Cloud-Instance---GCE-Feeder) before continuing
+Note: Please read the [GCE Introduction](https://github.com/MHA-Team/PTS-Team/wiki/Google-Cloud-Instance---GCE-Feeder) before continuing
 
 # 1. Requirements
 i. An existing PTS setup
 
 ii. A valid Google account that has not been setup for GCP before (It does NOT have to be the same as your G/S drive account)
 
-iii. A valid debit or credit card. Google validates these, and a prepaid card will not work. 
+iii. A valid debit or credit card. Google validates these, and a prepaid card will not work.
 
 iv. Usenet indexers and providers.
 
@@ -63,14 +63,14 @@ You're now ready to setup GCE from your existing setup!
 
 ![GCEDeploy](https://i.imgur.com/dGRckK9.jpg)
 
-6. Set your project interface. 
-   1. Use option 2 "Build a new project" to create a project with any name you want. 
-   1. Then use option 1 to select the project you just created. 
+6. Set your project interface.
+   1. Use option 2 "Build a new project" to create a project with any name you want.
+   1. Then use option 1 to select the project you just created.
 
 7. Select your:
    1. Processor Count
    1. RAM
-   1. NVME Count 
+   1. NVME Count
    1. OS Image - (***Recommended:** Public OS Image)
 
 8. Select your server region. (***Recommended**: Europe-West (NL) or US-East (Virginia) to be closest to your Usenet providers location

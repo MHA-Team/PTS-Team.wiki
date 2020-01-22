@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -13,19 +13,19 @@
 
 # Table of Contents: SickRage
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/SickRage#official-logo)
-* [About SickRage](https://github.com/PTS-Team/PTS-Team/wiki/SickRage#about-sickrage)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/SickRage#installing-sickrage-via-PTS)
-* [Configure SickRage: Newsgroups](https://github.com/PTS-Team/PTS-Team/wiki/SickRage#configure-sickrage---newsgroups)
-* [Configure SickRage: Torrents](https://github.com/PTS-Team/PTS-Team/wiki/SickRage#configure-sickrage---torrents)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/SickRage#PTS-forum-support-sickrage)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/SickRage#official-logo)
+* [About SickRage](https://github.com/MHA-Team/PTS-Team/wiki/SickRage#about-sickrage)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/SickRage#installing-sickrage-via-PTS)
+* [Configure SickRage: Newsgroups](https://github.com/MHA-Team/PTS-Team/wiki/SickRage#configure-sickrage---newsgroups)
+* [Configure SickRage: Torrents](https://github.com/MHA-Team/PTS-Team/wiki/SickRage#configure-sickrage---torrents)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/SickRage#PTS-forum-support-sickrage)
 
 ## Official Logo
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/sickrage-png.95/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About SickRage
@@ -38,13 +38,13 @@ SickRage is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS f
 * Donate to SickRage: https://github.com/SickRage/SickRage/wiki/Donations
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180429_8-png.94/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Accessing SickRage via PlexGuide
@@ -56,7 +56,7 @@ Once deployed via Docker, you can access SickRage through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing SickRage via PTS
@@ -78,7 +78,7 @@ Visit HSickRage via the following address provided to you!
 ----
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure SickRage - Newsgroups
@@ -135,7 +135,7 @@ Visit HSickRage via the following address provided to you!
   - Save Changes
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure SickRage - Torrents
@@ -143,7 +143,7 @@ Visit HSickRage via the following address provided to you!
 - Needs Help -
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -153,7 +153,7 @@ Visit HSickRage via the following address provided to you!
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/SickRage#table-of-contents-sickrage" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

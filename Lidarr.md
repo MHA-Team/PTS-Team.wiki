@@ -27,14 +27,14 @@ _**Table of Contents**_
 Lidarr is one of the most recognized programs utilized in order to obtain, maintain, and uPTSrade a user's music quality content. Lidarr operates in a hasty and efficient manner and provides a high degree of confidence in organizing and renaming files to be recognized both by [[Plex]] & [[Emby]]. For [[USENet|Usenet or BitTorrent]], Lidarr works both with [[NZBGET]] & [[SABNZBD]].
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-lidarr.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-lidarr.png" width="150"/>
 </p>
 
 # 2. Access Information
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | lidarr:8686 | Only for [[Internal App-to-App Communication]] 
+traefik** | lidarr:8686 | Only for [[Internal App-to-App Communication]]
 https | lidarr.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8686 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8686 | Ideal Only for Local Servers
@@ -120,7 +120,7 @@ Next, you will see custom and presets. Custom should only be used if the indexer
 Finally from here, type/paste in the API key and then [Save].
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-index1.png"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-index1.png"/>
 </p>
 
 ## b. Setting Up a Downloader
@@ -136,7 +136,7 @@ This part is generally easy to accomplish. It is recommend to have [[NZBGET]] or
 You only have two choices primarily to choose from. Select either [[NZBGET]] or [[SABNZBD]] and then follow the instructions below based on your choice.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-download2.png"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sonarr-download2.png"/>
 </p>
 
 ### ii. Setting up NZBGET
@@ -179,7 +179,7 @@ Save and exit!
 **Enable**: (Recommended, but not required) Remove failed downloads from download client history
 
 #### Remote Path Mappings
-For each downloader you use, you need to setup a remote mapping per downloader. A mapping is required per downloader for hardlinking to work. For more information, read [Sonarr, Radarr, Lidarr Remote Path Mappings](https://github.com/PTS-Team/PTS-Team/wiki/Remote-Path-Mappings)
+For each downloader you use, you need to setup a remote mapping per downloader. A mapping is required per downloader for hardlinking to work. For more information, read [Sonarr, Radarr, Lidarr Remote Path Mappings](https://github.com/MHA-Team/PTS-Team/wiki/Remote-Path-Mappings)
 
 Here is the mapping for nzbget:
 
@@ -201,7 +201,7 @@ Lidarr will send your newest files to plex for it to scan. This will just scan t
 
 Save and exit!
 
-### vi. Recommended NewsGroups 
+### vi. Recommended NewsGroups
 
 Top 5 tier news-server recommended by PlexGuide for [[SABNZBD]] & [[NZBGET]]! Very well known for completion and speeds (and my actual personal use):
 
@@ -221,7 +221,7 @@ If completed utilizing the NewsGroup portion, feel free to check out and explore
 
 * Visit the [[Jackett]] Wiki to obtain the URL & API.
 * Paste in the URL, but once your done; change the address to match http://jackett:9117 as shown below.
-* Paste in your API key 
+* Paste in your API key
 * Select Save
 
 <p align="center">
@@ -247,5 +247,3 @@ If completed utilizing the NewsGroup portion, feel free to check out and explore
 # 7. Summary
 
 Lidarr is a very easy program to utilize.  As long as you follow the basic information, any user just be good to go.  If you have any questions, please visit our forums at https://PTS
-
-

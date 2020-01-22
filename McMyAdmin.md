@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/euedLTl.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/euedLTl.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -35,16 +35,16 @@ Includes McMyAdmin front end and built-in (standard) Minecraft server.
 -----------------------------------------------
 When you first try to access the McMyAdmin web interface, you'll be "greeted" by a denied access image:
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/4rMVbZ3.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://imgur.com/4rMVbZ3.png" width="500"/>
 </p>
-In order to access McMyAdmin you have to "initialize" the default username, and then change it. 
+In order to access McMyAdmin you have to "initialize" the default username, and then change it.
 **Note that for all commands below that need to be typed that have quotes around them - DON'T type the quotes!**
 
 1. First, SSH into your server.
 
 1. Type `docker exec -it mcmyadmin /bin/bash`
 
-1. Now that you are operating "inside" the McMyAdmin Docker container, type `./minecraft/MCMA2_Linux_x86_64 /quit` 
+1. Now that you are operating "inside" the McMyAdmin Docker container, type `./minecraft/MCMA2_Linux_x86_64 /quit`
 
 1. You will get a message telling you the updater will download and install McMyAdmin to the current directory, and prompt you Y/N. Go ahead and type Y.
 
@@ -103,5 +103,3 @@ For the **latest builds that you can create and update yourself** (from https://
 
 
 ***
-
-

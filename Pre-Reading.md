@@ -28,7 +28,7 @@ We want to provide you a fundamental understanding of why PTS fork exists and wh
 * Is there a way to easily fork and allow users to make modifications within seconds to test or utilize?
 * Is there a way delegation of knowledge can be shared, rather than stuck with a few primary coders?
 
-As you can see, there are a lot of questions and too few answers. Why? Because everyone who desires to deploy a server has a certain configuration, limited resources, and a different pool of knowledge that truly simplifies the entire process. First, we must define a scope and/or a mission. 
+As you can see, there are a lot of questions and too few answers. Why? Because everyone who desires to deploy a server has a certain configuration, limited resources, and a different pool of knowledge that truly simplifies the entire process. First, we must define a scope and/or a mission.
 
 
 # 2. Caution
@@ -36,24 +36,24 @@ As you can see, there are a lot of questions and too few answers. Why? Because e
 Before going any further, here are some warnings to head to avoid unnecessary preliminary mistakes
 
 * PTS will only install on Ubuntu 18 or LTS and Debian 9 (install at your own risk!)
-* PTS requires x86/x64 architecture process (Intel and/or AMD) 
+* PTS requires x86/x64 architecture process (Intel and/or AMD)
 * Do not use Raspberry Pi to run PTS
 * PTS is designed for clean servers (users will have blocked ports or programs that interfere with PTS)
 * PTS requires root/Sudo access
 
 # 3. Defining the Mission Statement
 
-## A. **Mission Statement** 
+## A. **Mission Statement**
 
 PTS  is a **fork** of PGBlitz / Plexguide, an all-in-one media solution that deploys a Media Server through the use of either your local HDD or Google Drive; serving as unlimited back-end storage. PTS utilizes Ansible and Docker to streamline your Media Server while deploying multiple tools for your server operations.
 
-## B. **Talking Points** 
+## B. **Talking Points**
 
 In general, our mission and primary goal is to create an all-in-one media solution. To enable the mission statement, the users are required to have resources either through local hard drive or through the means of a cloud drive. It is recommended to utilize [Google Drive](https://goo.gl/7NR3Da) in that it becomes another chore to move data locally to [Google Drive](https://goo.gl/7NR3Da) down the road while facing [[Bandwidth]] constraints. Meanwhile, the endstate is to utilize [Ansible](https://www.ansible.com/) and [Docker](https://www.docker.com/) to streamline your server operations, while using multiple tools. Hence, we must consider how to develop tools to aid us in our server quest development process.
 
 # 4. Scope Development
 
-## A. General  
+## A. General
 
 Now that we have a mission statement, we need to define a scope. The scope should be based on our initial problem statement, combined through the use of our mission statement. The key thing to PTS's heart is that we care about the user understanding and learning something through the process. Through frustration, learning occurs ... and that is OK. PTS will never be perfect, but it gets better every day and through the support of the users. We learn together.
 
@@ -94,11 +94,11 @@ In this section, we'll talk about what some of the programs are in a limited man
 
 # 7. Resource Development
 
-* [Server Planning](https://github.com/PTS-Team/PTS-Team/wiki/Server-Storage-Planning)
-* [UseNet or Bittorrent](https://github.com/PTS-Team/PTS-Team/wiki/Usenet-or-Bittorrent)
-* [Install](https://github.com/PTS-Team/PTS-Team/wiki/Install-PlexGuide)
-* [Extra PTS Commands](https://github.com/PTS-Team/PTS-Team/wiki/Extra-PTS-Commands)
-* [PTS Repos](https://github.com/PTS-Team/PTS-Team/wiki/PTS-Repos)
+* [Server Planning](https://github.com/MHA-Team/PTS-Team/wiki/Server-Storage-Planning)
+* [UseNet or Bittorrent](https://github.com/MHA-Team/PTS-Team/wiki/Usenet-or-Bittorrent)
+* [Install](https://github.com/MHA-Team/PTS-Team/wiki/Install-PlexGuide)
+* [Extra PTS Commands](https://github.com/MHA-Team/PTS-Team/wiki/Extra-PTS-Commands)
+* [PTS Repos](https://github.com/MHA-Team/PTS-Team/wiki/PTS-Repos)
 * [[Common Issues]]
 
 # 8. Summary

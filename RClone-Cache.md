@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -14,11 +14,11 @@
 
 # Table of Contents: RClone (Cache)
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#official-logo)
-* [About RClone](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#about-rclone)
-* [Installing Unencrypted Cache via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#installing-rclone-unencrypted-cache-via-PTS)
-* [Installing Encrypted Cache via PlexGuide - Still in testing!!!](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#installing-rclone-encrypted-cache-via-PTS)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#PTS-forum-support-rclone)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#official-logo)
+* [About RClone](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#about-rclone)
+* [Installing Unencrypted Cache via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#installing-rclone-unencrypted-cache-via-PTS)
+* [Installing Encrypted Cache via PlexGuide - Still in testing!!!](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#installing-rclone-encrypted-cache-via-PTS)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#PTS-forum-support-rclone)
 
 
 ## Official Logo
@@ -26,7 +26,7 @@
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180505_233-png.119/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About RClone
@@ -39,7 +39,7 @@ Is a "rsync for cloud storage" - Google Drive, Amazon Drive, S3, Dropbox, Backbl
 * Donate: https://rclone.org/donate/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing RClone Unencrypted Cache via PTS
@@ -151,7 +151,7 @@ _Next, call the remote "**gdrive**" <<< case sensitive_
 They should mirror each other (it's recommend to drop some kind of file in Google to verify that it's correct)
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 -----
 
@@ -303,7 +303,7 @@ To check on everything, type:
 They should mirror each other (it's recommended to drop some kind of file in Google to verify that it's correct)
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -313,7 +313,7 @@ They should mirror each other (it's recommended to drop some kind of file in Goo
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#table-of-contents-rclone-cache" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -336,8 +336,8 @@ RClone Cache basically is ... (will continue to be improved upon).
 
 Below are two major ways you can utilized RClone Cache for PlexGuide:
 
-* [RClone Cache Unencrypted](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#rclone-cache-unencrypted)
-* [RClone Cache Encrypted](https://github.com/PTS-Team/PTS-Team/wiki/RClone-Cache#rclone-cache-encrypted)
+* [RClone Cache Unencrypted](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#rclone-cache-unencrypted)
+* [RClone Cache Encrypted](https://github.com/MHA-Team/PTS-Team/wiki/RClone-Cache#rclone-cache-encrypted)
 
 ## RClone Cache Unencrypted
 
@@ -355,7 +355,7 @@ Next, make a Crypt mount (type **8** as of RClone 1.40) and name it "**crypt**" 
 
 Finally, make another Crypt mount and name it "**gcrypt**". Point this at "**gdrive:/encrypt**" directly. This should be used by the Move script and all other write-traffic.
 
-**_Use or [RClone](https://github.com/PTS-Team/PTS-Team/wiki/RClone-&-UnionFS) guide if you need more info._**
+**_Use or [RClone](https://github.com/MHA-Team/PTS-Team/wiki/RClone-&-UnionFS) guide if you need more info._**
 
 _Visit our Website By Click the Picture Below!_
 [![N|Demo](https://pgblitz.com/media/PTSdemo-png.16/full)](https://PTS)

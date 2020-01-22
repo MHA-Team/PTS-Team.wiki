@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/KmjNRQd.jpg" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://i.imgur.com/KmjNRQd.jpg" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -28,7 +28,7 @@ Plugins are available for Plex on the [Downloads page](https://shokoanime.com/do
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | shoko:8111| Only for [[Internal App-to-App Communication]] 
+traefik** | shoko:8111| Only for [[Internal App-to-App Communication]]
 https | shoko.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http† | domain.com:8111| Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8111| Ideal Only for Local Servers
@@ -59,5 +59,3 @@ Default | (blank)
 ## Learn More About Shoko Server
 
 [http://shokoanime.com/shoko-server/](http://shokoanime.com/shoko-server/)
-
-

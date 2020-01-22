@@ -2,7 +2,7 @@
 ----
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-plex.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-plex.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -28,7 +28,7 @@ _**Table of Contents**_
 Plex... the main reason we are. Easy to set up? Ya. Complications at times? Ya. So "what does Plex do for me" you ask? Think of Plex as having your own version of Netflix, but rather through the files that you already own. Plex can be addictive, which is why we are both here. Starting off with a simple collection is rather satisfying, but then you start realizing that you're running out of drive space, running RAIDs, and now trying to push things to the cloud (or not). You're not contempt with the basic streaming services and the cable company has you boxed in! That's where Plex come into play! Before executing Plex, you have conducted some basic planning. Is the server powerful enough, how much disk space is available, and how can the server be cost effective for one's needs?
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-plex.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-plex.png" width="150"/>
 </p>
 
 <p align="center"><img src="https://PGBlitz.com//wikipics/plex-demo.png" width="600"></p>
@@ -38,7 +38,7 @@ Plex... the main reason we are. Easy to set up? Ya. Complications at times? Ya. 
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | plex:32400 | Only for [[Internal App-to-App Communication]] 
+traefik** | plex:32400 | Only for [[Internal App-to-App Communication]]
 https | plex.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:32400 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:32400 | Ideal Only for Local Servers
@@ -75,9 +75,9 @@ Installing the Plex Remote Edition is a-bit more involved, but easy to do if you
 <p align="center"><img src="https://PGBlitz.com/wikipics/plex-claim-ask.png" width="600"></p>
 <p align="center"><b>Plex Claim Ask - Terminal</b></p>
 
-Now that you entered your code, PTS will prompt you with some more information. You will need to visit: IP Address:[[32400|Port 32400]]/web. Do not forget the /web (if you do, you may see some Plex XML garbage and will start to ponder how to ask us a 1000 different ways to access your server).  
+Now that you entered your code, PTS will prompt you with some more information. You will need to visit: IP Address:[[32400|Port 32400]]/web. Do not forget the /web (if you do, you may see some Plex XML garbage and will start to ponder how to ask us a 1000 different ways to access your server).
 
-Ensure to follow the steps as listed to ensure that your able to access your server. It is recommended that if you are having issues, test out with a second device and see if you can access PLEX. Personally, it has been witnessed that PLEX will say your server is not able to get out and then with your phone, you can see it. 
+Ensure to follow the steps as listed to ensure that your able to access your server. It is recommended that if you are having issues, test out with a second device and see if you can access PLEX. Personally, it has been witnessed that PLEX will say your server is not able to get out and then with your phone, you can see it.
 
 # 4. Configuring Plex
 
@@ -175,7 +175,7 @@ Look for the E5-1650v3 series. This is a "Haswell" class CPU, but it was sold as
 
 ---------------------------------------------------------------------------
 
-## Host Install 
+## Host Install
 (Specific instructions and examples below are for a Hetzner dedicated server however much is useful for others as a guide):
 
 For Hetzner server users, the following is how to get the drivers and capability installed on the Linux host.
@@ -245,4 +245,3 @@ However on a non-dedicated VPS I use the output is:
 # 6. Summary
 
 Keep in mind to monitor your Plex Server at times. Ensure that you always have enough diskspace for transcoding and keep in mind that if your server is distant, many of your issues can be related to one common medium known as the Internet (slow downs along the way). Best of Luck!
-

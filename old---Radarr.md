@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -13,19 +13,19 @@
 
 # Table of Contents: Radarr
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/Radarr#official-logo)
-* [About Radarr](https://github.com/PTS-Team/PTS-Team/wiki/Radarr#about-radarr)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/Radarr#installing-radarr-via-PTS)
-* [Configure Radarr: Newsgroups](https://github.com/PTS-Team/PTS-Team/wiki/Radarr#configure-radarr---newsgroups)
-* [Configure Radarr: Torrents](https://github.com/PTS-Team/PTS-Team/wiki/Radarr#configure-radarr---torrents)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Radarr#PTS-forum-support-radarr)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/Radarr#official-logo)
+* [About Radarr](https://github.com/MHA-Team/PTS-Team/wiki/Radarr#about-radarr)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/Radarr#installing-radarr-via-PTS)
+* [Configure Radarr: Newsgroups](https://github.com/MHA-Team/PTS-Team/wiki/Radarr#configure-radarr---newsgroups)
+* [Configure Radarr: Torrents](https://github.com/MHA-Team/PTS-Team/wiki/Radarr#configure-radarr---torrents)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Radarr#PTS-forum-support-radarr)
 
 ## Official Logo
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/radarr-png.92/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About Radarr
@@ -38,13 +38,13 @@ Radarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS fee
 * Donate to Radarr: https://radarr.tv/donate
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/demoradarr-jpg.93/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Accessing Radarr via PlexGuide
@@ -56,7 +56,7 @@ Once deployed via Docker, you can access Radarr through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing Radarr via PTS
@@ -78,7 +78,7 @@ Visit HRadarr via the following address provided to you!
 ----
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure Radarr - Newsgroups
@@ -129,7 +129,7 @@ Follow the steps in order to ensure the successful configuration of Radarr!
 * Once loaded, click the green check. After this, you're good in setting your movie location (where they currently are)
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure Radarr - Torrents
@@ -152,7 +152,7 @@ Follow the steps in order to ensure the successful configuration of Radarr!
 * Then click test. If successful congrats! If it is not then try a different Host and make sure your port is correct.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -162,7 +162,7 @@ Follow the steps in order to ensure the successful configuration of Radarr!
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Radarr#table-of-contents-radarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

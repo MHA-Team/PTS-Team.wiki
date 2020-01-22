@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -17,18 +17,18 @@
 
 # Table of Contents: Plex
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/Plex#official-logo)
-* [About Plex](https://github.com/PTS-Team/PTS-Team/wiki/Plex#about-plex)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/Plex#installing-plex-via-PTS)
-* [Claiming Your Server](https://github.com/PTS-Team/PTS-Team/wiki/Plex#claiming-your-server)
-  * [Method 1 - PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/Plex#step-1-launch-plexguide)
-  * [Method 2 - Portainer](https://github.com/PTS-Team/PTS-Team/wiki/Plex#method-2---portainer)
-  * [Method 3 - Tunneling In](https://github.com/PTS-Team/PTS-Team/wiki/Plex#method-3---tunneling-in)
-  * [Method 4 - VNC](https://github.com/PTS-Team/PTS-Team/wiki/Plex#method-4---vnc-method-outdated---needs-replacement)
-* [Configure Plex](https://github.com/PTS-Team/PTS-Team/wiki/Plex#configure-your-plex-server)
-* [Accessing Plex](https://github.com/PTS-Team/PTS-Team/wiki/Plex#accessing-plex-via-plexguide)
-* [WebTools](https://github.com/PTS-Team/PTS-Team/wiki/Plex#step-7-webtools)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Plex#PTS-forum-support-plex)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/Plex#official-logo)
+* [About Plex](https://github.com/MHA-Team/PTS-Team/wiki/Plex#about-plex)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/Plex#installing-plex-via-PTS)
+* [Claiming Your Server](https://github.com/MHA-Team/PTS-Team/wiki/Plex#claiming-your-server)
+  * [Method 1 - PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/Plex#step-1-launch-plexguide)
+  * [Method 2 - Portainer](https://github.com/MHA-Team/PTS-Team/wiki/Plex#method-2---portainer)
+  * [Method 3 - Tunneling In](https://github.com/MHA-Team/PTS-Team/wiki/Plex#method-3---tunneling-in)
+  * [Method 4 - VNC](https://github.com/MHA-Team/PTS-Team/wiki/Plex#method-4---vnc-method-outdated---needs-replacement)
+* [Configure Plex](https://github.com/MHA-Team/PTS-Team/wiki/Plex#configure-your-plex-server)
+* [Accessing Plex](https://github.com/MHA-Team/PTS-Team/wiki/Plex#accessing-plex-via-plexguide)
+* [WebTools](https://github.com/MHA-Team/PTS-Team/wiki/Plex#step-7-webtools)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Plex#PTS-forum-support-plex)
 
 ## Official Logo
 
@@ -53,7 +53,7 @@ And, it’s really simple to start using and here is how it works:
 
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Accessing Plex via PlexGuide
@@ -65,7 +65,7 @@ Once deployed via Docker, you can access Plex through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing Plex via PTS
@@ -82,7 +82,7 @@ This question is very important because there are two ways PlexGuide will instal
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180423_158-png.56/full"></kbd></p>
 
-### STEP 3: (Remote Only) Do you need to Claim your Server? 
+### STEP 3: (Remote Only) Do you need to Claim your Server?
 
 * **NO** - [Click Here] to Skip this Portion
   * Only if your Server is already working/claimed!
@@ -133,11 +133,11 @@ From here, you will be able to install WebTools; an unofficial plugin for PLEX t
 
 ### STEP 8: Plex Addresses
 
-Visit Plex via the following address provided to you! A twist though, insure that you put a /web in front of whatever! If you do not, you will get a garbage XML page. If you 
+Visit Plex via the following address provided to you! A twist though, insure that you put a /web in front of whatever! If you do not, you will get a garbage XML page. If you
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180423_168-png.67/full"></kbd></p>
 
-If you can see your PLEX Server, skip section below and [CLICK HERE] or scroll down. Generally, **ONLY REMOTE USERS have PROBLEMS**! 
+If you can see your PLEX Server, skip section below and [CLICK HERE] or scroll down. Generally, **ONLY REMOTE USERS have PROBLEMS**!
 
 If your having problems claiming or seeing your server, view the section directly below for other claims methods!
 
@@ -145,7 +145,7 @@ Below is an example of being able to see a **YOUR REMOTE PLEX SERVER**!
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180423_169-png.68/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -154,7 +154,7 @@ Below is an example of being able to see a **YOUR REMOTE PLEX SERVER**!
 
 ### Method 1 - PlexGuide
 
-For the following method, please visit [Click Here](https://github.com/PTS-Team/PTS-Team/wiki/Plex#step-1-launch-plexguide)
+For the following method, please visit [Click Here](https://github.com/MHA-Team/PTS-Team/wiki/Plex#step-1-launch-plexguide)
 
 ### Method 2 - Portainer
 
@@ -208,7 +208,7 @@ Load putty
 * if you miss the '/web' from the end you will be given an XML Style Sheet error.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -225,7 +225,7 @@ Demo picture below of being able to see your SERVER! A claimed remote server wil
 
 A. For non-remote users (local), just ensure that you get the green check! If not, you may need to check your firewall and router (uPnP needs to be on). Skip to the next step.
 
-B. For remote users, ensure that you check the manual box and place 32400 as the port and hit save.  It may appear to work sometimes, sometimes not; but it does work. Use a secondary device before moving on to ensure that your connection is working and go somewhere else and come back to it and you'll notice it green.  
+B. For remote users, ensure that you check the manual box and place 32400 as the port and hit save.  It may appear to work sometimes, sometimes not; but it does work. Use a secondary device before moving on to ensure that your connection is working and go somewhere else and come back to it and you'll notice it green.
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180423_170-png.69/full"></kbd></p>
 
@@ -271,7 +271,7 @@ After enabling, we came back 30 seconds later and it works fine!
 * All the Rest; keep unchecked.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -281,7 +281,7 @@ After enabling, we came back 30 seconds later and it works fine!
 https://PTS/forums/plex-emby.51/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Plex#table-of-contents-plex" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 [![N|Demo](https://pgblitz.com/media/PTSdemo-png.16/full)](https://PTS)

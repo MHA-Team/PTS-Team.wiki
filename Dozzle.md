@@ -4,7 +4,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://github.com/amir20/dozzle/raw/master/demo.gif" width="450"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://github.com/amir20/dozzle/raw/master/demo.gif" width="450"/>
 </p>
 
 _**Table of Contents**_
@@ -42,7 +42,7 @@ n/a | DOCKER_API_VERSION | 1.38
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | dozzle:8080 | Only for [[Internal App-to-App Communication]] 
+traefik** | dozzle:8080 | Only for [[Internal App-to-App Communication]]
 https | dozzle.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8383 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8383 | Ideal Only for Local Servers
@@ -52,4 +52,3 @@ http | ipv4:8383 | Ideal Only for Local Servers
 # 4. Summary
 
 Dozzle is an easy to use plug-and-play Docker log viewer and makes for a great alternative to [[logarr]]
-

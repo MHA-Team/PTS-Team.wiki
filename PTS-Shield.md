@@ -17,15 +17,15 @@ _**Table of Contents**_
 
 ## 2. Intro
 
-What does it provide you? Protection through Google Authentication by shielding your container/apps from unauthorized users! Unlike PTS's Legacy [[ApPTSuard]], you sign in once and your apps are protected without having to sign in each time... over and over! 
+What does it provide you? Protection through Google Authentication by shielding your container/apps from unauthorized users! Unlike PTS's Legacy [[ApPTSuard]], you sign in once and your apps are protected without having to sign in each time... over and over!
 
-PTS Shield utilizes Google's OAuth in conjunction with [[Traefik]] and [Thomseddon's Authentication Project](https://github.com/thomseddon/traefik-forward-auth) - **PLEASE STAR HIS PROJECT**.  
+PTS Shield utilizes Google's OAuth in conjunction with [[Traefik]] and [Thomseddon's Authentication Project](https://github.com/thomseddon/traefik-forward-auth) - **PLEASE STAR HIS PROJECT**.
 
 **WARNING:* Will need to create another GSuite OAuth Key labeled ```web```
- 
+
 ## 3. Initial Actions
 
-### A. Prerequisites 
+### A. Prerequisites
 
 * First, you must have a [Google GSuite Business Account](https://goo.gl/7NR3Da)
 * Deployed Traefik and ensure that your Portainer is working @ https://portainer.yourdomain.com
@@ -44,7 +44,7 @@ PTS Shield utilizes Google's OAuth in conjunction with [[Traefik]] and [Thomsedd
 * Create: When finished, click the create button.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/wikipics/pg-sh2.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/wikipics/pg-sh2.png" width="500"/>
 </p>
 
 ## 4. PTS Actions
@@ -61,5 +61,4 @@ Just notes until snapshots are taken:
 
 ## 5. Conclusion
 
-PTS Shield is an awesome tool to provide you simple security powered by Google! Ensure to stop by [Thomseddon's Authentication Project](https://github.com/thomseddon/traefik-forward-auth) and give him a STAR if you like it! 
-
+PTS Shield is an awesome tool to provide you simple security powered by Google! Ensure to stop by [Thomseddon's Authentication Project](https://github.com/thomseddon/traefik-forward-auth) and give him a STAR if you like it!

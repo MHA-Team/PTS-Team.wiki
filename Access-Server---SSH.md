@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -13,17 +13,17 @@
 
 # Table of Contents: SSH
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/SSH#official-logo)
-* [About SSH](https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#about-ssh)
-* [Turn on Xor Configure SSH](https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#turn-on-xor-configure-ssh)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#PTS-forum-support-ssh)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/SSH#official-logo)
+* [About SSH](https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#about-ssh)
+* [Turn on Xor Configure SSH](https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#turn-on-xor-configure-ssh)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#PTS-forum-support-ssh)
 
 ## Official Logo
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/ssh-png.139/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About SSH
@@ -35,7 +35,7 @@ SSH, also known as Secure Socket Shell, is a network protocol that provides admi
 <p align="center"><kbd><img src="https://pgblitz.com/media/ssh-secure-shell-screenshot-jpg.140/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -72,7 +72,7 @@ Use bridge mode and assign an IP via mac address or in the OS, assign a STATIC I
 * Your network setup can be the main problem
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -82,7 +82,7 @@ Use bridge mode and assign an IP via mac address or in the OS, assign a STATIC I
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#table-of-contents-ssh" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

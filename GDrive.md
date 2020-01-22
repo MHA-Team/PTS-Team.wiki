@@ -30,7 +30,7 @@ By default, you can utilize rclone without using your own keys. As of October 20
 As of PTS 7.4, PTS takes care of the `gdrive` for the user! No more manual editing, but we will keep the manual instructions below.  PTS Clone makes it that simple.  Just have your [[Google OAuth Keys]] ready, select gdrive, deploy, and that's it!
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTS-clone-gdrive.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTS-clone-gdrive.png" width="600"/>
 </p>
 
 # 4. Manual Configuration
@@ -63,7 +63,7 @@ Type <kbd class="platform-all">n</kbd> & Press <kbd class="platform-all">ENTER</
 ----------------------------
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/rclone-autoconfig.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/rclone-autoconfig.png" width="600"/>
 </p>
 
 ----------------------------
@@ -73,7 +73,7 @@ Type <kbd class="platform-all">n</kbd> & Press <kbd class="platform-all">ENTER</
 ----------------------------
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/rclone-autoconfig.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/rclone-autoconfig.png" width="600"/>
 </p>
 
 ----------------------------
@@ -89,7 +89,7 @@ Type <kbd class="platform-all">n</kbd> & Press <kbd class="platform-all">ENTER</
 ----------------------------
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/rclone-googlesnip.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/rclone-googlesnip.png" width="600"/>
 </p>
 
 ----------------------------
@@ -103,6 +103,3 @@ Type <kbd class="platform-all">n</kbd> & Press <kbd class="platform-all">ENTER</
 # 5. Summary
 
 So either you conducted action the easy way or the hard way. Regardless, you configured rclone to talk to your Google Drive. PTS has safeguards built in to prevent you from launching an unknown or non-working drive. Good luck!
-
-
-

@@ -9,7 +9,7 @@ _**Table of Contents**_
 # 1. Intro
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/lazylibrarian-icon.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/lazylibrarian-icon.png" width="150"/>
 </p>
 
 ## [LazyLibrarian official information page](https://lazylibrarian.gitlab.io/)
@@ -23,7 +23,7 @@ _**Table of Contents**_
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | lazylibrarian:5299 | Only for [[Internal App-to-App Communication]] 
+traefik** | lazylibrarian:5299 | Only for [[Internal App-to-App Communication]]
 https | lazylibrarian.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:5299 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:5299 | Ideal Only for Local Servers
@@ -42,7 +42,7 @@ LazyLibrarian uses only 1 category for the downloaders to download both ebooks a
 
 LazyLibrarian will not search download subfolders, so you can't just specify `/mnt/downloads`. You will need to specify the specific directory where your downloader puts ebook/abook files. I
 
-If you use rutorrent but you aren't using categories to sort downloads, you want to use ```/mnt/downloads/rutorrent``` not ```/mnt/downloads/rutorrent/ebooks``` 
+If you use rutorrent but you aren't using categories to sort downloads, you want to use ```/mnt/downloads/rutorrent``` not ```/mnt/downloads/rutorrent/ebooks```
 
 ## Default Paths (configured automatically)
 Incase you are uPTSrading or change the paths and it's causing problems, here are the default paths to assist you!
@@ -52,5 +52,3 @@ Path | Info
 Download Folder | /mnt/downloads/sabnzbd/ebooks,/mnt/downloads/nzbget/ebooks,/mnt/downloads/qbittorrent/ebooks,/mnt/downloads/rutorrent/ebooks
 ebooks Library Folder | /mnt/unionfs/ebooks
 abook Library Folder | /mnt/unionfs/abooks
-
-

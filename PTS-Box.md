@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-custom.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-custom.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -14,9 +14,9 @@ _**Table of Contents**_
 ----
 # 1. Intro
 
-We made installing and removing apps through PTS Box dead simple.  Just queue your apps, type deploy and off it goes for installation. PTS Box Removal will ensure to shut down your container and remove the data so you can call it a day! Check out the videos for more information! 
+We made installing and removing apps through PTS Box dead simple.  Just queue your apps, type deploy and off it goes for installation. PTS Box Removal will ensure to shut down your container and remove the data so you can call it a day! Check out the videos for more information!
 
-# 3. PTS YouTube - App Install 
+# 3. PTS YouTube - App Install
 
 NOT RECORDED YET
 
@@ -29,6 +29,3 @@ NOT RECORDED YET
 # 4. Summary
 
 Easy and Simple! Hope the videos were useful!
-
-
-

@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -13,19 +13,19 @@
 
 # Table of Contents: Lidarr
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#official-logo)
-* [About Lidarr](https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#about-lidarr)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#installing-lidarr-via-PTS)
-* [Configure Lidarr: Newsgroups](https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#configure-lidarr---newsgroups)
-* [Configure Lidarr: Torrents](https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#configure-lidarr---torrents)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#PTS-forum-support-lidarr)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#official-logo)
+* [About Lidarr](https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#about-lidarr)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#installing-lidarr-via-PTS)
+* [Configure Lidarr: Newsgroups](https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#configure-lidarr---newsgroups)
+* [Configure Lidarr: Torrents](https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#configure-lidarr---torrents)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#PTS-forum-support-lidarr)
 
 ## Official Logo
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/lidarr-png.90/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About Lidarr
@@ -38,13 +38,13 @@ Lidarr is a music collection manager for Usenet and BitTorrent users. It can mon
 * Donate to Lidarr: https://opencollective.com/lidarr
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/lidarr-jpg.88/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Accessing Lidarr via PlexGuide
@@ -56,7 +56,7 @@ Once deployed via Docker, you can access Lidarr through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing Lidarr via PTS
@@ -78,7 +78,7 @@ Visit HLidarr via the following address provided to you!
 ----
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure Lidarr - Newsgroups
@@ -137,7 +137,7 @@ Follow the steps in order to ensure the successful configuration of Lidarr!
 * In the future if you have shows already and you click import, click the TV Folder under RECENT
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure Lidarr - Torrents
@@ -160,7 +160,7 @@ Follow the steps in order to ensure the successful configuration of Lidarr!
 * Then click test. If successful congrats! If it is not then try a different Host and make sure your port is correct.
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -170,7 +170,7 @@ Follow the steps in order to ensure the successful configuration of Lidarr!
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/Lidarr#table-of-contents-lidarr" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

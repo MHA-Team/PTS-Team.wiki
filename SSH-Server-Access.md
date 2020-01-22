@@ -6,9 +6,9 @@ _**Table of Contents**_
 ----
 # Table of Contents: SSH
 
-* [About SSH](https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#about-ssh)
-* [Turn on Xor Configure SSH](https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#turn-on-xor-configure-ssh)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/Access-Server---SSH#PTS-forum-support-ssh)
+* [About SSH](https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#about-ssh)
+* [Turn on Xor Configure SSH](https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#turn-on-xor-configure-ssh)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/Access-Server---SSH#PTS-forum-support-ssh)
 
 ## About SSH
 
@@ -48,8 +48,3 @@ Use bridge mode and assign an IP via mac address or in the OS, assign a STATIC I
 * Your network setup can be the main problem
 
 ----
-
-
-
-
-

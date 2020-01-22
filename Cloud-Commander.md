@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-cloudcmd.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-cloudcmd.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -15,10 +15,10 @@ _**Table of Contents**_
 ----
 # 1. Intro
 
-Cloud Commander is an a quick an efficient way to access your files through the use of a browser.  Not only does Cloud Commander assist you with file management, but a user is can upload, download, rename files, and even run terminal commands! 
+Cloud Commander is an a quick an efficient way to access your files through the use of a browser.  Not only does Cloud Commander assist you with file management, but a user is can upload, download, rename files, and even run terminal commands!
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cloudcmd-logo.png" width="400"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/cloudcmd-logo.png" width="400"/>
 </p>
 
 Case in point, Cloud Commander was originally utilized for PTS's Legacy Super Transfer2, but now serves as an additional application to assist you in the use of your server!
@@ -27,7 +27,7 @@ Case in point, Cloud Commander was originally utilized for PTS's Legacy Super Tr
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | cloudcmd:7999 | Only for [[Internal App-to-App Communication]] 
+traefik** | cloudcmd:7999 | Only for [[Internal App-to-App Communication]]
 https | cloudcmd.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:7999 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:7999 | Ideal Only for Local Servers
@@ -64,5 +64,3 @@ Cloud Commander has several useful features that are highlighted in the video ab
 # 5. Summary
 
 Cloud Commander is an exceeding well, put together, and useful program.  A great tool for deployment for any server operational needs.  To some extent, it could eliminate the use of [[NextCloud]] and similar programs due to it's accessibility!
-
-

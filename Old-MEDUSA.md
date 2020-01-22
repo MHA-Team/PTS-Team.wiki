@@ -1,10 +1,10 @@
 .
 
 <p align="center">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki" target="_blank"><img src="https://pgblitz.com/media/4-wiki-png.189/full" width="200"/>
   <a href="https://PTS/" target="_blank"><img src="https://pgblitz.com/media/5-plexguide-png.188/full" width="200"/>
   <a href="https://PTS/threads/plexguide-install-instructions.243/" target="_blank"><img src="https://pgblitz.com/media/1-install-png.191/full" width="200"/>
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/PTS-Intro-&-Quick-FAQ-101" target="_blank"><img src="https://pgblitz.com/media/6-new-png.187/full" width="200"/>
   <a href="https://PTS/threads/your-discord-invite.769/" target="_blank"><img src="https://pgblitz.com/media/3-discord-png.190/full" width="200"/>
   <a href="https://PTS/dbtech-donate/monthly-developer-costs.1/donate" target="_blank"><img src="https://pgblitz.com/media/2-donation-png.192/full" width="200"/>
 </p>
@@ -13,19 +13,19 @@
 
 # Table of Contents: MEDUSA
 
-* [Official Logo](https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#official-logo)
-* [About MEDUSA](https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#about-medusa)
-* [Installing via PlexGuide](https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#installing-medusa-via-PTS)
-* [Configure MEDUSA: Newsgroups](https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#configure-medusa---newsgroups)
-* [Configure MEDUSA: Torrents](https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#configure-medusa---torrents)
-* [PTS Forum Support](https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#PTS-forum-support-medusa)
+* [Official Logo](https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#official-logo)
+* [About MEDUSA](https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#about-medusa)
+* [Installing via PlexGuide](https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#installing-medusa-via-PTS)
+* [Configure MEDUSA: Newsgroups](https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#configure-medusa---newsgroups)
+* [Configure MEDUSA: Torrents](https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#configure-medusa---torrents)
+* [PTS Forum Support](https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#PTS-forum-support-medusa)
 
 ## Official Logo
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180429_9-png.96/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## About MEDUSA
@@ -36,13 +36,13 @@ Medusa is a program that downloads your favorite TV shows, then processes and st
 * Contributors: https://github.com/pymedusa/Medusa/graphs/contributors
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 <p align="center"><kbd><img src="https://pgblitz.com/media/snip20180429_10-png.97/full"></kbd></p>
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Accessing MEDUSA via PlexGuide
@@ -54,7 +54,7 @@ Once deployed via Docker, you can access MEDUSA through:
 <p align="right">
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Installing MEDUSA via PTS
@@ -76,7 +76,7 @@ Visit HMEDUSA via the following address provided to you!
 ----
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure MEDUSA - Newsgroups
@@ -123,7 +123,7 @@ Visit HMEDUSA via the following address provided to you!
 - HIT SAVE and Go Find Your Shows
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ## Configure MEDUSA - Torrents
@@ -131,7 +131,7 @@ Visit HMEDUSA via the following address provided to you!
 Needs Help
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----
@@ -141,7 +141,7 @@ Needs Help
 https://PTS/forums/PTS-3rd-party-programs.148/
 
 <p align="right">
-  <a href="https://github.com/PTS-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
+  <a href="https://github.com/MHA-Team/PTS-Team/wiki/MEDUSA#table-of-contents-medusa" target="_blank"><img src="https://pgblitz.com/media/8-top-png.36/full" width="200"/>
 </p>
 
 ----

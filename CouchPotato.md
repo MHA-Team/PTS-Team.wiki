@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-couch.png" width="500"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-couch.png" width="500"/>
 </p>
 
 _**Table of Contents**_
@@ -17,7 +17,7 @@ WIKI UNDER CONSTRUCTION - PLEASE CLICK THE LINK BELOW FOR THE OLDER WIKI
 [CLICK HERE](https://PTS/news/wiki/couchpotato/)
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-couchpotato.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-couchpotato.png" width="600"/>
 </p>
 
 1. Click Icon Gear Icon at the very bottom left corner
@@ -37,5 +37,3 @@ Movie Manager: Turn on and type /unionfs/movies as the location!
 # 2. Summary
 
 NONE SO FAR
-
-

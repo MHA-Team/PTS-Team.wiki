@@ -14,14 +14,14 @@ _**Table of Contents**_
 A newsgroup / torrent managing program that downloads NZBGET files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. NZBGET is known for it's stability and is a top recommended for use of PlexGuide over [[SABNZBD]].
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nzbget.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nzbget.png" width="150"/>
 </p>
 
 # 2. Access Information
 
 Protocol | Address | Notes
 --- | --- | ---
-traefik** | nzbget:6789 | Only for [[Internal App-to-App Communication]] 
+traefik** | nzbget:6789 | Only for [[Internal App-to-App Communication]]
 https | nzbget.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:6789 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:6789 | Ideal Only for Local Servers
@@ -41,7 +41,7 @@ http | ipv4:6789 | Ideal Only for Local Servers
 Goto Settings in the upper right corner and then select the following News-Server from the left.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/nzbget-information.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/nzbget-information.png" width="600"/>
 </p>
 
 ## A. News-Servers
@@ -66,7 +66,7 @@ Here are top 5 tier news-server recommended by PlexGuide! Very well known for co
 * When finished, click test server
 * Save all changes when finished
 
-## B. Security 
+## B. Security
 
 * Security > User
 * Change Username & Password
@@ -97,5 +97,3 @@ CertStore | ${AppDir}/cacert.pem
 # 6. Summary
 
 That's it; PlexGuide takes care of the rest for you! View the video attached above for more detailed information!
-
-

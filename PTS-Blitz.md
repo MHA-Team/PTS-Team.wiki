@@ -26,7 +26,7 @@ _**Table of Contents**_
 PTS Blitz was based on Flicker-Rate's SuperTransfer concept. SuperTransfer worked, but was complicated and created many problems. Over the course of the Summer in 2017, I was thinking of the word blitz (in about storming a battle field) and was just thinking about packets of data just collecting in a spot and attacking the first thing they see (the GDSA keys). To help streamline the concept after creating the code, Physik streamlined it further to ensure that data integrity was maintained.  As a result, we now have PTS Blitz, including the encrypted version. PTS Blitz has been further simplified and resulted in the creation of [[PTS Clone]]; which keeps executes deployments in a streamlined manner.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/blitz-highlight.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/blitz-highlight.png" width="600"/>
 </p>
 
 # 2. PTS Blitz Advantages - Disadvantages
@@ -50,7 +50,7 @@ Disadvantages of PTS Blitz over [[PTS Move]]:
 
 ## ii. Information
 
-The setup for this process is easy.  
+The setup for this process is easy.
 
 * Have the [[Google OAuth Keys]] generated and saved!
 * Select PTS Blitz Unencrypted
@@ -73,12 +73,12 @@ The setup for this process is easy.
 
 ## ii. Information
 
-The setup for this process is easy.  
+The setup for this process is easy.
 
 * Have the [[Google OAuth Keys]] generated and saved!
 * Select PTS Blitz Encrypted
 * Goto PTS Clone - OAuth & Mounts
-* Set the Client ID 
+* Set the Client ID
 * Set the Secret ID
 * Set your team drive, validate, and select the correct one
 * Set a Primary Password & SALT Password
@@ -104,14 +104,11 @@ it reads the download mappings and instead of looking for `/mnt/downloads/_downl
 --
 Arr has to organize the files, To hardlink inside mergerfs, it requires everything being inside the merger (aka /mnt/unionfs) for rapid importing to work. The downloader mappers tell arr to look in /mnt/unionfs/nzbget so then it does a mv. But underlying, mergerfs will do a rename in the real location, which is /mnt/downloads. There isn't a way to force that rename operation to occur in /mnt/move instead or we would just do that, this is a behavior we cannot change.
 
-Files that exist in `/mnt/downloads/_category_` will be moved for uploading. 
+Files that exist in `/mnt/downloads/_category_` will be moved for uploading.
 
 Blitz runs in a batch, it grabs everything ready at that time and uploads it. It **will not** move other files in the background while actively uploading!
 
 Arr however will continue to import and organize the next set of files. So typically files sit in `/mnt/downloads/_category_` for 0-45m (depending on active upload).
 
 During this entire process, once arr does the import, the file stays at `/mnt/unionfs/_category_/[...]`
-this is so plex can scan it and have it available without first waiting for it to be uploaded. 
-
-
-
+this is so plex can scan it and have it available without first waiting for it to be uploaded.

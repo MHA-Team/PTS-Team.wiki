@@ -17,7 +17,7 @@ _**Table of Contents**_
 Mellow creates a Discord Bot which can communicate with several APIs like [[Ombi]], [[Sonarr]], [[Radarr]] and [[Tautulli]]. From the bot, in Discord, you can search and request in Ombi, get a list of all content from Tautulli and more !
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-mellow.png" width="150"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-mellow.png" width="150"/>
 </p>
 
 
@@ -39,7 +39,7 @@ http | ipv4:5060 | Ideal Only for Local Servers
 ## a. Discord Bot Creation
 
 Before setting Mellow up, you'll need a Discord server with your bot inside.
-You can check the official Discord website for more information: https://discordapi.com/permissions.html 
+You can check the official Discord website for more information: https://discordapi.com/permissions.html
 
 The bot will need following permissions:
 * Read Messages
@@ -94,6 +94,3 @@ The main commands are
 * Tautulli
   * libraries: get a list of all libraries on your server
   * refreshlibrary: refresh all libraries in tautulli
-
-
-

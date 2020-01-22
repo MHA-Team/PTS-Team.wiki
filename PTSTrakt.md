@@ -4,7 +4,7 @@ _**Table of Contents**_
 2. [How to Utilize](#2-how-to-utilize)
 3. [Commands](#3-commands)
 4. [Summary](#4-summary)
-5. [FAQ Guide](#5-faq-guide) 
+5. [FAQ Guide](#5-faq-guide)
 
 ----
 # 1. Intro
@@ -12,7 +12,7 @@ _**Table of Contents**_
 PTSTrakt is a seamless user experience tool developed by PlexGuide along with the modified use of Traktarr to provide an effortless installation! PTSTrakt does the following three basic things.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-demo.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-demo.png" width="600"/>
 </p>
 
 * Provides a series of checkers to ensure that the user is able to install the program (sonarr and/or radarr)
@@ -34,7 +34,7 @@ Follow these steps to ensure that you deploy PTSTrakt successfully.
 ## b. Trakt API-Key
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-keys.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-keys.png" width="600"/>
 </p>
 
 To obtain the Trakt API, conduct the following steps:
@@ -53,7 +53,7 @@ In regards to the paths, ensure that you have PTSdrives, PTS, or PTSMove deploye
 Radarr and Sonarr are using mounts outside of unionfs!
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-path.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-path.png" width="600"/>
 </p>
 
 For most users, the following paths would be:
@@ -69,17 +69,17 @@ Note: If your paths are different after /unionfs, please enter it correctly! Onc
 The profile is simple to set. Listed are the default profiles!
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-profile.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-profile.png" width="600"/>
 </p>
 
-If you created your own profile, you may enter here; but be aware that everything is case sensitive. If you deploy a bad profile (which PTS cannot check for), you will have to correct everything accordingly! In most cases, it's easy to put Any and then adjust Any in both Sonarr/Radarr for simplification. 
+If you created your own profile, you may enter here; but be aware that everything is case sensitive. If you deploy a bad profile (which PTS cannot check for), you will have to correct everything accordingly! In most cases, it's easy to put Any and then adjust Any in both Sonarr/Radarr for simplification.
 
 ## e. Deploy PTSTrak
 
 Simple! Once everything is set, you can select this option. If both Sonarr and Radarr are not running, PTS will stop you! If you are running one of the programs, PTS will warn of the program that is not running and continue to deploy.
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-deploy.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-deploy.png" width="600"/>
 </p>
 
 Please note that if you make any changes AFTER you deploy PTSTrakt, the program must be redeployed! If not, the user will be confused on why the changes did not apply!
@@ -90,14 +90,14 @@ To execute the PTSTrakt commands, please [[click here|PTSTrakt Commands]]
 
 # 4. Summary
 
-Utilizing PTSTrakt is simple. Just setup, run, and go. 
+Utilizing PTSTrakt is simple. Just setup, run, and go.
 
 # 5. FAQ Guide
 
 * Check on Service, type ```sudo systemctl status PTStrakt``` (as shown below)
 
 <p align="center">
-<a href="https://github.com/PTS-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-service2.png" width="600"/>
+<a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/PTStrakt-service2.png" width="600"/>
 </p>
 
 * Want to advance edit the file? A user can, but DO NOT redeploy! Just follow the current steps
@@ -105,5 +105,3 @@ Utilizing PTSTrakt is simple. Just setup, run, and go.
   1. ```sudo systemctl stop PTStrakt```
   1. ```nano /opt/appdata/PTStrakt/config.json```
   1. ```sudo systemctl start PTStrakt```
-
-

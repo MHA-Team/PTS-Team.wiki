@@ -7,7 +7,7 @@ Claiming Your Plex Server
 * Method 1: Using the Program - Everything works in the script
   -- Skip Down to Plex Setup Optimization & Setup - Below
 
-* Method 2:[ Through Portainer](https://github.com/PTS-Team/PTS-Team/wiki/Claiming-Your-Plex-Server) - Fast & Works Well
+* Method 2:[ Through Portainer](https://github.com/MHA-Team/PTS-Team/wiki/Claiming-Your-Plex-Server) - Fast & Works Well
 
 * Method 3: Tunneling In (Information Below)
 
