@@ -63,3 +63,5 @@ A container with the same name already exists. Portainer can automatically remov
 11. Click Replace
 
 Congratulations you have deployed radarrsyncarr!!!
+
+Original Project: https://github.com/syncarr/syncarr
