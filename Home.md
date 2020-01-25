@@ -74,7 +74,15 @@ sudo apt-get install wget -y
 sudo wget -qO- https://raw.githubusercontent.com/MHA-Team/Install/master/install.sh | sudo bash
 
 ```    
+### Optional - updating your PTS-Team fork to the new MHA-Team fork
+IDoMnCi came up with a great script to change all the links on an existing PTS-Team fork (NOT PG 8.x) to the MHA-Team fork.
+Details - https://github.com/MHA-Team/Install/pull/4
+```
+sudo wget -qO- https://raw.githubusercontent.com/MHA-Team/Install/master/relocate.sh | sudo bash
 
+sudo ptsupdate
+
+```
 ## Configuring PTS 
   
 Configuring PTS fork is the same as configuring PG / PlexGuide.
