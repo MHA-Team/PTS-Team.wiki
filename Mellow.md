@@ -93,4 +93,4 @@ The main commands are
 
 * Tautulli
   * libraries: get a list of all libraries on your server
-  * refreshlibrary: refresh all libraries in tautulli
+  * refreshlibraries: refresh all libraries in tautulli
