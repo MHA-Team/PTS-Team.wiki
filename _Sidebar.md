@@ -174,5 +174,6 @@
     1. [[Auto Delete Log]]
     1. [[Plex Plugin DB Backup]]
     1. [[Plex fast BACKUP]]
+    1. [[Delete All Unmonitored from Radarr]]
 
 </details>
