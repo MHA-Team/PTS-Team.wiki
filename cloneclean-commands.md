@@ -35,4 +35,8 @@ sudo pkill -f /opt/pgclone/scripts/cloneclean.sh   && ps -ef | grep -v grep | gr
  
  
 ### Kill cloneclean Processes
- sudo pkill -f /opt/pgclone/scripts/cloneclean.sh 
+ sudo pkill -f /opt/pgclone/scripts/cloneclean.sh
+
+### Disable cloneclean
+sudo systemctl stop cloneclean.service
+sudo systemctl disable cloneclean.service
