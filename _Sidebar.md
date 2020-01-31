@@ -166,6 +166,7 @@
 1. [[Custom Containers|Custom Containers]]
 1. [[Deploying Varken, Influx, Telegraf, Grafana]]
 1. [[cloneclean commands]]
+1. [[Understanding htop]]
 
 <details open><summary><strong>Scripts</strong></summary>
 
