@@ -12,7 +12,7 @@ find "$(cat /var/plexguide/server.hd.path)/downloads/nzb" -mindepth 1 -type f -a
 
 
 
-### Time is in minutes 600=10Hrs
+### Time for cloneclean to remove nzb -- Time is in minutes 600=10Hrs
 cat /var/plexguide/cloneclean.nzb
 
 
