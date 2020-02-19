@@ -61,7 +61,7 @@ Leave **PART B** alone. This portion ensures that common variables are executed 
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/containers-step1.png" width="600"/>
 </p>
 
-**PART C** is what enables PTS ApPTSuard.  This may change in the future, but if you want your container exempt, remove this first line.
+**PART C** is what enables PTS AppGuard.  This may change in the future, but if you want your container exempt, remove this first line.
 
 **PART D** is what enables your domains and subdomains for your programs.  I would recommend that you not utilize this.
 
