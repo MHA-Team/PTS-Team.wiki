@@ -30,5 +30,5 @@
 ### Kill CloneClean Processes
 `sudo pkill -f /opt/pgclone/scripts/cloneclean.sh`
 
-### Disable CloneClean**
+### Disable CloneClean
 `sudo systemctl stop cloneclean.service && sudo systemctl disable cloneclean.service`
