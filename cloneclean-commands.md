@@ -30,5 +30,21 @@
 ### Kill CloneClean Processes
 `sudo pkill -f /opt/pgclone/scripts/cloneclean.sh`
 
+---
 ### Disable CloneClean
+(Not recommended except for testing - your files will not get pushed to /mnt/move automatically without cloneclean running)
+
 `sudo systemctl stop cloneclean.service && sudo systemctl disable cloneclean.service`
+
+### Enable CloneClean
+`sudo systemctl enable cloneclean.service && sudo systemctl start cloneclean.service`
+
+---
+### To check if there is a @hourly cloneclean line in your crontab file
+
+Use `sudo crontab -e` to check /edit the file - remove any lines with cloneclean.sh on them.
+
+Then run
+
+`sudo pkill -f /opt/pgclone/scripts/cloneclean.sh
+sudo service cloneclean restart`
