@@ -33,7 +33,7 @@ Here are top 5 tier news-server recommended by PlexGuide! Very well known for co
 ## II. YouTube Video - Understanding USENET
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=3qKoS2XPFEQ&t=9s"><img src="https://PTS.com/wikipics/usenet-youtube.png" width="400"/></p>
+<a href="https://www.youtube.com/watch?v=3qKoS2XPFEQ&t=9s"><img src="https://PGBlitz.com/wikipics/usenet-youtube.png" width="400"/></p>
 <p align="center"><b>PTS YOUTUBE: Understanding USENET</b></p>
 
 
@@ -41,17 +41,17 @@ Here are top 5 tier news-server recommended by PlexGuide! Very well known for co
 
 Back in the day (which is not too far away), content was shared through the use of newsgroups. Personally, recall in trying to use it the first time (1999); USENET was complicated, time-consuming, and difficult to use (which now is not the case).  Most USENET companies provided a USENET Client/Reader that enabled you to view their forums. Traditionally, the forums utilized are not what they are today. Most of the forums contained simple postings with shared files that a user would download with the provided software. Imagine downloading hundreds of files to discover that one file was bad.  
 
-<p align="center"><img src="https://PTS.com/wikipics/usenet-oldphoto.png" width="400"></p>
+<p align="center"><img src="https://PGBlitz.com/wikipics/usenet-oldphoto.png" width="400"></p>
 <p align="center"><b>USENET - Year: 1981</b></p>
 
 The achilleas heel of USENET was that bad files would result in you either searching for new content to REPEAT the long drawn out process or you had to repair the file with the software provide.  Even worse, USENET was not unlimited.  You would have spent $10 - $20 a month just to download several gigs of content (which was a lot back then).  Yes, all the bad downloaded files counted against the user.  As you can see below, a legacy episode of the Simpsons reveals the idea of USENET back then.  
 
-<p align="center"><img src="https://PTS.com/wikipics/usenet-simpsons.png" width="400"></p>
+<p align="center"><img src="https://PGBlitz.com/wikipics/usenet-simpsons.png" width="400"></p>
 <p align="center"><b>USENET - 20th Century Fox's - Simpsons - Comic Book Guy</b></p>
 
 Sadly yes, people did chat and post messages within newsgroups; but they are all currently dominated through the use of binary (file) posts. So if visit a newsgroups site, you'll notice they'll talk about data retention. Data retention is the files and postings that the newsgroup hosts are holding onto. If you discover shows that you once found before, they may not exist if the USENET provider deleted all of the older posts. This is why it is important to pay attention to the hosting providers' retention policy.  As of now, many are holding on to post for the last 3500 days.  
   
-<p align="center"><img src="https://PTS.com/wikipics/usenet-setup.png" width="400"></p>
+<p align="center"><img src="https://PGBlitz.com/wikipics/usenet-setup.png" width="400"></p>
 <p align="center"><b>USENET - Generic Server to Client Set Up</b></p>
 
 ## IV. USENET Advantages
