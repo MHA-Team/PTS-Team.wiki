@@ -13,7 +13,7 @@ PTS Fork was made so that you as the user can utilized your forked version of pl
 # 2. PTS YouTube - PTS Fork
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=YFwdi-RQJtk" target="_blank"><img src="https://PGBlitz.com//wikipics/PTSfork-v2.png" width="600"/>
+<a href="https://www.youtube.com/watch?v=YFwdi-RQJtk" target="_blank"><img src="https://PGBlitz.com/wikipics/pgfork-v2.png" width="600"/>
 </p>
 
 # 3. Information
