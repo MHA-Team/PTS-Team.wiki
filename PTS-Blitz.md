@@ -45,7 +45,7 @@ Disadvantages of PTS Blitz over [[PTS Move]]:
 ## i. PTS YouTube - PTS Blitz Unencrypted
 
 <p align="center">
-<a href="https://youtu.be/2P17B8SFmLQ" target="_blank"><img src="https://PGBlitz.com//wikipics/youtube-PTS-no-encryption.png" width="600"/>
+<a href="https://youtu.be/2P17B8SFmLQ" target="_blank"><img src="https://PGBlitz.com/wikipics/youtube-pgblitz-no-encryption.png" width="600"/>
 </p>
 
 ## ii. Information
@@ -68,7 +68,7 @@ The setup for this process is easy.
 ## i. PTS YouTube - PTS Blitz Encrypted
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=OFRg99Qjnnw&t=" target="_blank"><img src="https://PGBlitz.com//wikipics/youtube-PTS-encryption.png" width="600"/>
+<a href="https://www.youtube.com/watch?v=OFRg99Qjnnw&t=" target="_blank"><img src="https://PGBlitz.com/wikipics/youtube-pgblitz-encryption.png" width="600"/>
 </p>
 
 ## ii. Information
