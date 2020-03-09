@@ -8,7 +8,7 @@
 
 <br>
 
-<p align="center"><kbd><img src="https://PGBlitz.com//wikipics/PTSlady-night.gif" width="600""></kbd></p>
+<p align="center"><kbd><img src="https://PGBlitz.com/wikipics/pglady-night.gif" width="600""></kbd></p>
 
 <br>
 
