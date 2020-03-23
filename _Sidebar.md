@@ -103,6 +103,7 @@
 1. [[DelugeVPN]]
 1. [[Dozzle]]
 1. [[Duplicati]]
+1. [[Filebrowser]]
 1. [[FlexGet]]
 1. [[Gazee]]
 1. [[Headphones]]
