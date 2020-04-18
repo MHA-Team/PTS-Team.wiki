@@ -121,7 +121,6 @@
 1. [[Monitorr]]
 1. [[Muximux]]
 1. [[Mylar]]
-1. [[netstat]]
 1. [[NextCloud]]
 1. [[NowShowing]]
 1. [[NZBHydra2]]
@@ -144,6 +143,7 @@
 1. [[Ubooquity]]
 1. [[Varken]]
 1. [[vnc-xfce]]
+1. [[vnstat]]
 1. [[ZeroTier]]
 
 </details>
