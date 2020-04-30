@@ -5,7 +5,8 @@ _**Table of Contents**_
 1. [Intro](#1-intro)
 2. [Access Information](#2-access-information)
 3. [Summary](#3-summary)
-
+4. [Set to Private] (#4-set-to-private)
+5. [Add Users] (#5-add-users)
 ----
 # 1. Intro
 
@@ -31,4 +32,12 @@ To access the program after deployment, you can reach it via the following metho
 
 A simple way for a user to deploy an IRC chat!
 
+# 4. Set to Private
 
+change the line where it says public from true to false
+
+nano /opt/appdata/thelounge/config.js
+
+# 5. Add Users
+
+sudo docker exec -it thelounge s6-setuidgid abc thelounge add yourusername
