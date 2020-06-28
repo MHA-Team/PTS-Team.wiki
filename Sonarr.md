@@ -24,7 +24,7 @@ _**Table of Contents**_
 ----
 # 1. Intro
 
-Sonarr is one of the most recognized programs utilized in order to obtain, maintain, and upgrade a user's TV show quality content. Sonarr operates in a hasty and efficient manner and provides a high degree of confidence in organizing and renaming files to be recognized both by [[Plex]] & [[Emby]]. For [[USENet|Usenet or BitTorrent]], Sonarr works both with [[NZBGET]] & [[SABNZBD]].
+Sonarr is one of the most recognized programs utilized in order to obtain, maintain, and upgrade a user's TV show quality content. Sonarr operates in a hasty and efficient manner and provides a high degree of confidence in organizing and renaming files to be recognized both by [[Plex]] & [[Emby]]. For [[USENet|Usenet or BitTorrent]], Sonarr works both with [[NZBGet]] & [[SABnzbd]].
 
 <p align="center">
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://plexguide.com/wikipics/logo-sonarr.png" width="150"/>
@@ -45,8 +45,8 @@ http | ipv4:8989 | Ideal Only for Local Servers
 
 ## b. 3rd Party Connection Tips
 
-* Sonarr to NZBGET, type _nzbget_ in the address (not 127.0.0.1 or the IP)
-* Sonarr to SABNZBD, type _sabnzbd_ in the address (not 127.0.0.1 or the IP)
+* Sonarr to NZBGet, type _nzbget_ in the address (not 127.0.0.1 or the IP)
+* Sonarr to SABnzbd, type _sabnzbd_ in the address (not 127.0.0.1 or the IP)
 
 # 3. Library Location
 This is where the renamed/organized files are for playing on plex and where sonarr will look for your library.
@@ -150,26 +150,26 @@ When Finished, select [Save] in the upper right corner.
 
 ### a. General Information
 
-It is recommended to have [[NZBGET]] or [[SABNZBD]] deployed before moving on to ensure that connection is working when testing. First, start by selecting download clients and then selecting the [+] symbol. For Google GCE, it is recommended to use [[NZBGET]] due to its ability to keep up with mass downloads!
+It is recommended to have [[NZBGet]] or [[SABnzbd]] deployed before moving on to ensure that connection is working when testing. First, start by selecting download clients and then selecting the [+] symbol. For Google GCE, it is recommended to use [[NZBGet]] due to its ability to keep up with mass downloads!
 
 <p align="center">
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/radarr12.png" width="500"/>
 </p>
 
-You only have two choices primarily to choose from. Select either [[NZBGET]] or [[SABNZBD]] and then follow the instructions below based on your choice.
+You only have two choices primarily to choose from. Select either [[NZBGet]] or [[SABnzbd]] and then follow the instructions below based on your choice.
 
 <p align="center">
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com/wikipics/radarr13.png" width="250"/>
 </p>
 
-### b. Setting up NZBGET
+### b. Setting up NZBGet
 
-Prior to setting up, ensure to have [[NZBGET]] deployed first!
+Prior to setting up, ensure to have [[NZBGet]] deployed first!
 
 1. Type in the Name ```nzbget```
 2. For the host, type in ```nzbget``` (not localhost or the ip address)
 3. Ensure that port is ```6789```
-4. Put the username and password of NZBGET (if one was set)
+4. Put the username and password of NZBGet (if one was set)
 5. Must be ```tv``` (all lowercase)
 6. Test the connection
 7. Select [Save]
@@ -180,15 +180,15 @@ Prior to setting up, ensure to have [[NZBGET]] deployed first!
 
 Once complete, exit!
 
-### c. Setting up SABNZBD
+### c. Setting up SABnzbd
 
-Prior to setting up, ensure you have [[SABNZBD]] deployed first!
+Prior to setting up, ensure you have [[SABnzbd]] deployed first!
 
 1. Type in the Name ```sabnzbd```
 2. For the host, type in ```sabnzbd``` (not localhost or the ip address)
 3. Ensure that port is ```8080```
-4. Paste your API key from SABNZBD
-5. Put the username and password of SABNZBD (if one was set)
+4. Paste your API key from SABnzbd
+5. Put the username and password of SABnzbd (if one was set)
 6. Must be ```tv``` (all lowercase)
 7. Test the connection
 8. Select [Save]
