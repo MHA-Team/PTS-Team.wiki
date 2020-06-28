@@ -188,7 +188,7 @@ Prior to setting up, ensure you have [[SABNZBD]] deployed first!
 2. For the host, type in ```sabnzbd``` (not localhost or the ip address)
 3. Ensure that port is ```8080```
 4. Paste your API key from SABNZBD
-5. Put the username and password of NZBGET (if one was set)
+5. Put the username and password of SABNZBD (if one was set)
 6. Must be ```tv``` (all lowercase)
 7. Test the connection
 8. Select [Save]
