@@ -3,7 +3,7 @@ _**Table of Contents**_
 
 1. [Intro](#1-intro)
 1. [Access Information](#2-access-information)
-1. [PTS YouTube - NZBGET](#3-PTS-youtube)
+1. [PTS YouTube - NZBGet](#3-PTS-youtube)
 1. [Configuration](#4-configuration)
 1. [Default Paths](#5-default-paths)
 1. [Summary](#5-summary)
@@ -11,7 +11,7 @@ _**Table of Contents**_
 ----
 # 1. Intro
 
-A newsgroup / torrent managing program that downloads NZBGET files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. NZBGET is known for it's stability and is a top recommended for use of PlexGuide over [[SABNZBD]].
+A newsgroup / torrent managing program that downloads NZBGet files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. NZBGet is known for it's stability and is a top recommended for use of PlexGuide over [[SABNZBD]].
 
 <p align="center">
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/logo-nzbget.png" width="150"/>
