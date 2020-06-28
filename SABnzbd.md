@@ -2,22 +2,18 @@
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/preview-sab.png" width="500"/>
 </p>
 
-Quick Reference - [http://sabnzbd.PTS](http://sabnzbd.PTS)
-**NOTE:** Starting with v8.1, plexguide will autoconfigure the paths, categories, and some essential settings by default.
-
 _**Table of Contents**_
 
 1. [Intro](#1-intro)
 1. [Access Information](#2-access-information)
-1. [PTS YouTube - SABNZBD](#3-PTS-youtube---sabnzbd)
+1. [PTS YouTube - SABnzbd](#3-PTS-youtube---sabnzbd)
 1. [Configuration](#4-configuration)
 1. [Summary](#5-summary)
 
 ----
 # 1. Intro
 
-A newsgroup / torrent managing program that downloads NZBGET files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. SABNZBD is known for it's user interface, but PlexGuide recommends to [[NZBGET]]. Either way, the choice is yours!
-
+A newsgroup / torrent managing program that downloads NZB files and works normally in conjunction with programs such as [[Sonarr]], [[Radarr]], and [[Lidarr]] to track, download, extract, and complete the assembly of a requested file. SABnzbd is known for it's easy to use user interface.
 <p align="center">
 <a href="https://github.com/MHA-Team/PTS-Team/wiki/" target="_blank"><img src="https://PGBlitz.com//wikipics/sabnzbd-banner.png" width="400"/>
 </p>
@@ -31,7 +27,7 @@ https | sabnzbd.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8080 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8080 | Ideal Only for Local Servers
 
-# 3. PTS YouTube - SABNZBD
+# 3. PTS YouTube - SABnzbd
 
 NOT READY YET
 
