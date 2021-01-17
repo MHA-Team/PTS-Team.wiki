@@ -101,3 +101,8 @@ Uninstall docker and let the PTS script re-install this is a permissions error.
 
 ### I get some other errors HELP ME!
 If you're having an issue with an app, redeploy it first. Make sure you scroll up and copy the entire output from the deployment and put in on Pastebin and share it with us. We need this to help. Also, don't forget to tell us if you're using move or blitz, what version of PTS you're on and when's the last time you deployed mounts/apps.
+
+### Do you have a discord channel?
+We do - Look under pgblitz-pts-support on https://discord.gg/cKsMwMZ
+
+There are common sense rules you have to follow.
