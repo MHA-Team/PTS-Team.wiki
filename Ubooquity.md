@@ -20,5 +20,6 @@ In order to create a password you will need to access http://yourip:2203/ubooqui
 Please note - the trailing / will cause an error of being unable to set a password.
 
 Behavior occurs: http://yourip:2203/ubooquity/admin/
+
 Works as normal: http://yourip:2203/ubooquity/admin
 
