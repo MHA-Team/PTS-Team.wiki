@@ -13,6 +13,12 @@ WIKI UNDER CONSTRUCTION - PLEASE CLICK THE LINK BELOW FOR THE OLDER WIKI
 
 # 2. Summary
 
-NONE SO FAR
+In the newest deployment the container is missing the port mapping for port 2203. In Portainer you will need to stop the container > click duplicate/edit > click map additional port > 0.0.0.0:2203 to 2203.
 
+In order to create a password you will need to access http://yourip:2203/ubooquity/admin.
+
+Please note - the trailing / will cause an error of being unable to set a password.
+
+Behavior occurs: http://yourip:2203/ubooquity/admin/
+Works as normal: http://yourip:2203/ubooquity/admin
 
