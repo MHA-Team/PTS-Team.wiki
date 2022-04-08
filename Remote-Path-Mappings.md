@@ -44,11 +44,11 @@ If you decide to try another downloader, you'll probably forget about these **re
 
 | Host             | Remote Path                     |                    Local Path |
 |------------------|---------------------------------|------------------------------:|
-| qbittorrent-vpn  | /mnt/downloads/qbittorrent-vpn/ | /mnt/unionfs/qbittorrent-vpn/ |
-| rutorrent-vpn    | /mnt/downloads/rutorrent-vpn/   |   /mnt/unionfs/rutorrent-vpn/ |
-| deluge-vpn       | /mnt/downloads/deluge-vpn/      |      /mnt/unionfs/deluge-vpn/ |
-| transmission-vpn | /mnt/downloads/deluge-vpn/      |      /mnt/unionfs/deluge-vpn/ |
-| rflood-vpn       | /mnt/downloads/rflood-vpn/      |      /mnt/unionfs/rflood-vpn/ |
+| qbittorrent-vpn  | /mnt/downloads/qbittorrentvpn/ | /mnt/unionfs/qbittorrentvpn/ |
+| rutorrent-vpn    | /mnt/downloads/rutorrentvpn/   |   /mnt/unionfs/rutorrentvpn/ |
+| deluge-vpn       | /mnt/downloads/delugevpn/      |      /mnt/unionfs/delugevpn/ |
+| transmission-vpn | /mnt/downloads/delugevpn/      |      /mnt/unionfs/delugevpn/ | ??
+| rflood-vpn       | /mnt/downloads/rfloodvpn/      |      /mnt/unionfs/rfloodvpn/ |
 
 Use this image as a reference, once your done, it should look like this! Remember you need to do it in sonarr & radarr, lidarr too if you use it.
 
