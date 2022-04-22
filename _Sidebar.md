@@ -82,7 +82,7 @@
 1. [[Radarr4k]]
 1. [[RadarrHDR]]
 1. [[RuTorrent]]
-1. [[SABNZBD]]
+1. [[SABnzbd]]
 1. [[Sonarr]]
 1. [[Sonarr4k]]
 1. [[SonarrHDR]]
