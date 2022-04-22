@@ -27,6 +27,8 @@ https | sabnzbd.domain.com | [[Traefik]] must be Deployed; Remote Servers
 http | domain.com:8080 | Poor Security Practice - Stop with [[PTS Port Guard]]
 http | ipv4:8080 | Ideal Only for Local Servers
 
+In order to use simply "sabnzbd" in your Sonarr or Radarr configurations for the downloader client, you will need to edit your sabnzbd.ini file (stored in /opt/appdata/sabnzbd) to add "sabnzbd" to your hostlist (i.e. host_whitelist = sabnzbd.domain.com, sabnzbd). EDITOR Note: similar may be needed for torrent clients but nobody can confirm?
+
 # 3. PTS YouTube - SABnzbd
 
 NOT READY YET
